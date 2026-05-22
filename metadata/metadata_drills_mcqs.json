@@ -1,0 +1,2298 @@
+{
+  "session": 0,
+  "sessionTitle": "Metadata Drills — Planets & Nakshatras (Sequences, Lords, Durations)",
+  "noteTitle": "Metadata Drills - Planets & Nakshatras",
+  "version": "0.1.0-draft",
+  "sourceFiles": [
+    "session_1_",
+    "session_2",
+    "session_3",
+    "session_4",
+    "1770211880536Kundali_Format.jpg"
+  ],
+  "description": "Pure rote-repetition drills. Reuse continuously to internalise the 9 planets, the Vimshottari dasha order, the 27 Nakshatras, their lords, durations, and positional patterns. No reasoning required — just recall.",
+  "questions": [
+    {
+      "id": "m0-q01",
+      "topic": "Planets — Sanskrit Names",
+      "stem": "Sanskrit name for the Sun?",
+      "options": [
+        "Chandra",
+        "Surya",
+        "Shani",
+        "Shukra"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sun = Surya. (Reference: Astromania planet list, Session 1.)",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q02",
+      "topic": "Planets — Sanskrit Names",
+      "stem": "Sanskrit name for the Moon?",
+      "options": [
+        "Mangal",
+        "Guru",
+        "Chandra",
+        "Budha"
+      ],
+      "correctIndex": 2,
+      "explanation": "Moon = Chandra.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q03",
+      "topic": "Planets — Sanskrit Names",
+      "stem": "Sanskrit name for Mars?",
+      "options": [
+        "Mangal",
+        "Shukra",
+        "Guru",
+        "Budha"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mars = Mangal.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q04",
+      "topic": "Planets — Sanskrit Names",
+      "stem": "Sanskrit name for Mercury?",
+      "options": [
+        "Budha",
+        "Brihaspati",
+        "Shani",
+        "Shukra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mercury = Budha. (Not to be confused with Buddha the teacher.)",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q05",
+      "topic": "Planets — Sanskrit Names",
+      "stem": "Sanskrit names for Jupiter include:",
+      "options": [
+        "Shani / Yama",
+        "Shukra / Daitya",
+        "Guru / Brihaspati",
+        "Surya / Aditya"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jupiter = Guru or Brihaspati.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q06",
+      "topic": "Planets — Sanskrit Names",
+      "stem": "Sanskrit name for Venus?",
+      "options": [
+        "Shani",
+        "Shukra",
+        "Budha",
+        "Surya"
+      ],
+      "correctIndex": 1,
+      "explanation": "Venus = Shukra.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q07",
+      "topic": "Planets — Sanskrit Names",
+      "stem": "Sanskrit name for Saturn?",
+      "options": [
+        "Mangal",
+        "Shani",
+        "Surya",
+        "Shukra"
+      ],
+      "correctIndex": 1,
+      "explanation": "Saturn = Shani.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q08",
+      "topic": "Planets — English Names",
+      "stem": "Chandra is the Sanskrit name for which planet/luminary?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Moon",
+        "Mercury"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chandra = Moon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q09",
+      "topic": "Planets — English Names",
+      "stem": "Budha refers to which planet?",
+      "options": [
+        "Venus",
+        "Saturn",
+        "Mercury",
+        "Jupiter"
+      ],
+      "correctIndex": 2,
+      "explanation": "Budha = Mercury.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q10",
+      "topic": "Planets — English Names",
+      "stem": "Brihaspati refers to which planet?",
+      "options": [
+        "Venus",
+        "Jupiter",
+        "Saturn",
+        "Mars"
+      ],
+      "correctIndex": 1,
+      "explanation": "Brihaspati = Guru = Jupiter.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q11",
+      "topic": "Planets — English Names",
+      "stem": "Shukra is the Sanskrit name for:",
+      "options": [
+        "Venus",
+        "Mars",
+        "Saturn",
+        "Mercury"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shukra = Venus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q12",
+      "topic": "Planets — English Names",
+      "stem": "Mangal is the Sanskrit name for:",
+      "options": [
+        "Sun",
+        "Jupiter",
+        "Mars",
+        "Mercury"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mangal = Mars.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q13",
+      "topic": "Planets — English Names",
+      "stem": "Shani is the Sanskrit name for:",
+      "options": [
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Sun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Shani = Saturn.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q14",
+      "topic": "Planets — English Names",
+      "stem": "Surya is the Sanskrit name for:",
+      "options": [
+        "Jupiter",
+        "Moon",
+        "Sun",
+        "Mars"
+      ],
+      "correctIndex": 2,
+      "explanation": "Surya = Sun.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q15",
+      "topic": "Planets — Standard Sequence",
+      "stem": "How many planets (grahas) are used in Vedic astrology?",
+      "options": [
+        "7",
+        "8",
+        "12",
+        "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "9 grahas: Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, Ketu.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q16",
+      "topic": "Planets — Standard Sequence",
+      "stem": "In the standard 9-planet (Navagraha) list, which is at position 1?",
+      "options": [
+        "Sun",
+        "Moon",
+        "Mercury",
+        "Mars"
+      ],
+      "correctIndex": 0,
+      "explanation": "Order: 1.Sun 2.Moon 3.Mars 4.Mercury 5.Jupiter 6.Venus 7.Saturn 8.Rahu 9.Ketu.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q17",
+      "topic": "Planets — Standard Sequence",
+      "stem": "Position 3 in the standard 9-planet list is:",
+      "options": [
+        "Mars",
+        "Jupiter",
+        "Venus",
+        "Mercury"
+      ],
+      "correctIndex": 0,
+      "explanation": "Position 3 = Mars.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q18",
+      "topic": "Planets — Standard Sequence",
+      "stem": "Position 4 in the standard 9-planet list is:",
+      "options": [
+        "Saturn",
+        "Venus",
+        "Mercury",
+        "Jupiter"
+      ],
+      "correctIndex": 2,
+      "explanation": "Position 4 = Mercury.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q19",
+      "topic": "Planets — Standard Sequence",
+      "stem": "Position 5 in the standard 9-planet list is:",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Rahu",
+        "Venus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Position 5 = Jupiter.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q20",
+      "topic": "Planets — Standard Sequence",
+      "stem": "Position 7 in the standard 9-planet list is:",
+      "options": [
+        "Ketu",
+        "Rahu",
+        "Saturn",
+        "Venus"
+      ],
+      "correctIndex": 2,
+      "explanation": "Position 7 = Saturn.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q21",
+      "topic": "Planets — Standard Sequence",
+      "stem": "Position 8 in the standard 9-planet list is:",
+      "options": [
+        "Rahu",
+        "Ketu",
+        "Moon",
+        "Saturn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Position 8 = Rahu.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q22",
+      "topic": "Planets — Standard Sequence",
+      "stem": "Position 9 (last) in the standard 9-planet list is:",
+      "options": [
+        "Saturn",
+        "Sun",
+        "Rahu",
+        "Ketu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Position 9 = Ketu.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q23",
+      "topic": "Planets — Standard Sequence",
+      "stem": "Which planet comes immediately AFTER Mars in the standard 9-planet list?",
+      "options": [
+        "Venus",
+        "Jupiter",
+        "Sun",
+        "Mercury"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mars (3) → Mercury (4).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q24",
+      "topic": "Planets — Standard Sequence",
+      "stem": "Which planet comes immediately BEFORE Saturn in the standard 9-planet list?",
+      "options": [
+        "Venus",
+        "Jupiter",
+        "Mars",
+        "Rahu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Venus (6) → Saturn (7).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q25",
+      "topic": "Planets — Standard Sequence",
+      "stem": "Which planet comes immediately AFTER Jupiter in the standard 9-planet list?",
+      "options": [
+        "Rahu",
+        "Saturn",
+        "Venus",
+        "Mars"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jupiter (5) → Venus (6).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q26",
+      "topic": "Planets — Standard Sequence",
+      "stem": "Which planet comes immediately BEFORE Mercury in the standard 9-planet list?",
+      "options": [
+        "Sun",
+        "Mars",
+        "Jupiter",
+        "Moon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mars (3) → Mercury (4).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q27",
+      "topic": "Planets — Standard Sequence",
+      "stem": "Which two planets are the shadow / nodal planets (chhaya grahas) and sit at positions 8 and 9?",
+      "options": [
+        "Sun and Moon",
+        "Mars and Mercury",
+        "Jupiter and Saturn",
+        "Rahu and Ketu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rahu and Ketu are the lunar nodes — Dragon's head and tail (Session 3).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q28",
+      "topic": "Vimshottari — Dasha Sequence",
+      "stem": "Which planet's mahadasha is FIRST in the Vimshottari sequence (i.e., the first Nakshatra Ashwini is ruled by which planet)?",
+      "options": [
+        "Mars",
+        "Jupiter",
+        "Sun",
+        "Ketu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vimshottari sequence: Ketu → Venus → Sun → Moon → Mars → Rahu → Jupiter → Saturn → Mercury → (repeat).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q29",
+      "topic": "Vimshottari — Dasha Sequence",
+      "stem": "In the Vimshottari mahadasha sequence, which planet's dasha comes AFTER Ketu?",
+      "options": [
+        "Mars",
+        "Venus",
+        "Moon",
+        "Sun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ketu (7y) → Venus (20y).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q30",
+      "topic": "Vimshottari — Dasha Sequence",
+      "stem": "In the Vimshottari mahadasha sequence, which planet's dasha comes AFTER Venus?",
+      "options": [
+        "Moon",
+        "Sun",
+        "Rahu",
+        "Mars"
+      ],
+      "correctIndex": 1,
+      "explanation": "Venus (20y) → Sun (6y).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q31",
+      "topic": "Vimshottari — Dasha Sequence",
+      "stem": "In the Vimshottari mahadasha sequence, which planet's dasha comes AFTER Sun?",
+      "options": [
+        "Mars",
+        "Moon",
+        "Rahu",
+        "Jupiter"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sun (6y) → Moon (10y).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q32",
+      "topic": "Vimshottari — Dasha Sequence",
+      "stem": "In the Vimshottari mahadasha sequence, which planet's dasha comes AFTER Moon?",
+      "options": [
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Mercury"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moon (10y) → Mars (7y).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q33",
+      "topic": "Vimshottari — Dasha Sequence",
+      "stem": "In the Vimshottari mahadasha sequence, which planet's dasha comes AFTER Mars?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Rahu",
+        "Mercury"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mars (7y) → Rahu (18y). (NOTE: differs from the standard 9-planet listing where Mars→Mercury.)",
+      "difficulty": "hard"
+    },
+    {
+      "id": "m0-q34",
+      "topic": "Vimshottari — Dasha Sequence",
+      "stem": "In the Vimshottari mahadasha sequence, which planet's dasha comes AFTER Rahu?",
+      "options": [
+        "Ketu",
+        "Saturn",
+        "Mercury",
+        "Jupiter"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rahu (18y) → Jupiter (16y).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q35",
+      "topic": "Vimshottari — Dasha Sequence",
+      "stem": "In the Vimshottari mahadasha sequence, which planet's dasha comes AFTER Jupiter?",
+      "options": [
+        "Saturn",
+        "Venus",
+        "Mercury",
+        "Mars"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jupiter (16y) → Saturn (19y).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q36",
+      "topic": "Vimshottari — Dasha Sequence",
+      "stem": "In the Vimshottari mahadasha sequence, which planet's dasha comes AFTER Saturn?",
+      "options": [
+        "Ketu",
+        "Mercury",
+        "Sun",
+        "Venus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Saturn (19y) → Mercury (17y).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q37",
+      "topic": "Vimshottari — Dasha Sequence",
+      "stem": "After Mercury's dasha completes, the Vimshottari cycle restarts with which planet?",
+      "options": [
+        "Mars",
+        "Sun",
+        "Venus",
+        "Ketu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mercury (17y) → cycle restarts at Ketu (7y).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q38",
+      "topic": "Vimshottari — Dasha Sequence",
+      "stem": "Which planet's dasha comes BEFORE Mercury in the Vimshottari sequence?",
+      "options": [
+        "Mars",
+        "Saturn",
+        "Venus",
+        "Jupiter"
+      ],
+      "correctIndex": 1,
+      "explanation": "Saturn → Mercury.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q39",
+      "topic": "Vimshottari — Dasha Sequence",
+      "stem": "Which planet's dasha comes BEFORE Rahu in the Vimshottari sequence?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Mercury",
+        "Mars"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mars → Rahu.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q40",
+      "topic": "Vimshottari — Dasha Sequence",
+      "stem": "Which planet's dasha comes BEFORE Jupiter in the Vimshottari sequence?",
+      "options": [
+        "Mars",
+        "Mercury",
+        "Rahu",
+        "Saturn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rahu → Jupiter.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q41",
+      "topic": "Vimshottari — Duration",
+      "stem": "Total length of one full Vimshottari mahadasha cycle?",
+      "options": [
+        "100 years",
+        "120 years",
+        "144 years",
+        "108 years"
+      ],
+      "correctIndex": 1,
+      "explanation": "7+20+6+10+7+18+16+19+17 = 120 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q42",
+      "topic": "Vimshottari — Duration",
+      "stem": "Mahadasha length of Ketu?",
+      "options": [
+        "10 years",
+        "7 years",
+        "17 years",
+        "6 years"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ketu = 7 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q43",
+      "topic": "Vimshottari — Duration",
+      "stem": "Mahadasha length of Venus?",
+      "options": [
+        "19",
+        "17",
+        "20",
+        "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "Venus = 20 years (the longest).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q44",
+      "topic": "Vimshottari — Duration",
+      "stem": "Mahadasha length of Sun?",
+      "options": [
+        "7",
+        "10",
+        "6",
+        "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sun = 6 years (the shortest).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q45",
+      "topic": "Vimshottari — Duration",
+      "stem": "Mahadasha length of Moon?",
+      "options": [
+        "17",
+        "7",
+        "10",
+        "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "Moon = 10 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q46",
+      "topic": "Vimshottari — Duration",
+      "stem": "Mahadasha length of Mars?",
+      "options": [
+        "7",
+        "18",
+        "6",
+        "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mars = 7 years (same as Ketu).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q47",
+      "topic": "Vimshottari — Duration",
+      "stem": "Mahadasha length of Rahu?",
+      "options": [
+        "17",
+        "16",
+        "19",
+        "18"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rahu = 18 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q48",
+      "topic": "Vimshottari — Duration",
+      "stem": "Mahadasha length of Jupiter?",
+      "options": [
+        "17",
+        "16",
+        "18",
+        "19"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jupiter = 16 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q49",
+      "topic": "Vimshottari — Duration",
+      "stem": "Mahadasha length of Saturn?",
+      "options": [
+        "18",
+        "19",
+        "17",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Saturn = 19 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q50",
+      "topic": "Vimshottari — Duration",
+      "stem": "Mahadasha length of Mercury?",
+      "options": [
+        "17",
+        "10",
+        "16",
+        "18"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mercury = 17 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q51",
+      "topic": "Vimshottari — Duration",
+      "stem": "Which planet has the SHORTEST mahadasha?",
+      "options": [
+        "Ketu",
+        "Moon",
+        "Sun",
+        "Mars"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sun = 6 years — the shortest.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q52",
+      "topic": "Vimshottari — Duration",
+      "stem": "Which planet has the LONGEST mahadasha?",
+      "options": [
+        "Venus",
+        "Saturn",
+        "Jupiter",
+        "Rahu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Venus = 20 years — the longest.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q53",
+      "topic": "Vimshottari — Duration",
+      "stem": "Which two planets share a 7-year mahadasha?",
+      "options": [
+        "Sun and Moon",
+        "Ketu and Mars",
+        "Mars and Mercury",
+        "Rahu and Saturn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ketu = 7 years; Mars = 7 years.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q54",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "How many Nakshatras are there in total?",
+      "options": [
+        "30",
+        "12",
+        "27",
+        "21"
+      ],
+      "correctIndex": 2,
+      "explanation": "27 Nakshatras; 360° ÷ 13°20' = 27.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q55",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #1 is:",
+      "options": [
+        "Ashwini",
+        "Rohini",
+        "Bharni",
+        "Kritika"
+      ],
+      "correctIndex": 0,
+      "explanation": "#1 = Ashwini.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q56",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #2 is:",
+      "options": [
+        "Rohini",
+        "Ashwini",
+        "Bharni",
+        "Kritika"
+      ],
+      "correctIndex": 2,
+      "explanation": "#2 = Bharni.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q57",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #3 is:",
+      "options": [
+        "Rohini",
+        "Ashwini",
+        "Mrigshira",
+        "Kritika"
+      ],
+      "correctIndex": 3,
+      "explanation": "#3 = Kritika.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q58",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #4 is:",
+      "options": [
+        "Ardra",
+        "Rohini",
+        "Bharni",
+        "Mrigshira"
+      ],
+      "correctIndex": 1,
+      "explanation": "#4 = Rohini.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q59",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #5 is:",
+      "options": [
+        "Ardra",
+        "Punarvasu",
+        "Mrigshira",
+        "Rohini"
+      ],
+      "correctIndex": 2,
+      "explanation": "#5 = Mrigshira.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q60",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #6 is:",
+      "options": [
+        "Punarvasu",
+        "Pushya",
+        "Mrigshira",
+        "Ardra (Aardra)"
+      ],
+      "correctIndex": 3,
+      "explanation": "#6 = Ardra (Aardra).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q61",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #7 is:",
+      "options": [
+        "Ashlesha",
+        "Ardra",
+        "Punarvasu",
+        "Pushya"
+      ],
+      "correctIndex": 2,
+      "explanation": "#7 = Punarvasu.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q62",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #8 is:",
+      "options": [
+        "Magha",
+        "Punarvasu",
+        "Pushya",
+        "Ashlesha"
+      ],
+      "correctIndex": 2,
+      "explanation": "#8 = Pushya.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q63",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #9 is:",
+      "options": [
+        "Punarvasu",
+        "Magha",
+        "Aashlesha (Ashlesha)",
+        "Pushya"
+      ],
+      "correctIndex": 2,
+      "explanation": "#9 = Aashlesha (Ashlesha).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q64",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #10 is:",
+      "options": [
+        "Magha",
+        "Ashlesha",
+        "Poorva-Falguni",
+        "Hast"
+      ],
+      "correctIndex": 0,
+      "explanation": "#10 = Magha.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q65",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #11 is:",
+      "options": [
+        "Uttara-Falguni",
+        "Magha",
+        "Hast",
+        "Poorva-Falguni"
+      ],
+      "correctIndex": 3,
+      "explanation": "#11 = Poorva-Falguni (Purva Phalguni).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q66",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #12 is:",
+      "options": [
+        "Chitra",
+        "Hast",
+        "Uttara-Falguni",
+        "Poorva-Falguni"
+      ],
+      "correctIndex": 2,
+      "explanation": "#12 = Uttara-Falguni (Uttara Phalguni).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q67",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #13 is:",
+      "options": [
+        "Hast (Hasta)",
+        "Uttara-Falguni",
+        "Swati",
+        "Chitra"
+      ],
+      "correctIndex": 0,
+      "explanation": "#13 = Hast (Hasta).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q68",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #14 is:",
+      "options": [
+        "Swati",
+        "Hast",
+        "Vishakha",
+        "Chitra"
+      ],
+      "correctIndex": 3,
+      "explanation": "#14 = Chitra.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q69",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #15 is:",
+      "options": [
+        "Vishakha",
+        "Chitra",
+        "Anuradha",
+        "Swati"
+      ],
+      "correctIndex": 3,
+      "explanation": "#15 = Swati.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q70",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #16 is:",
+      "options": [
+        "Vishakha",
+        "Swati",
+        "Anuradha",
+        "Jyestha"
+      ],
+      "correctIndex": 0,
+      "explanation": "#16 = Vishakha.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q71",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #17 is:",
+      "options": [
+        "Anuradha",
+        "Vishakha",
+        "Jyestha",
+        "Moola"
+      ],
+      "correctIndex": 0,
+      "explanation": "#17 = Anuradha.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q72",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #18 is:",
+      "options": [
+        "Jyestha",
+        "Poorva-Shadha",
+        "Moola",
+        "Anuradha"
+      ],
+      "correctIndex": 0,
+      "explanation": "#18 = Jyestha.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q73",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #19 is:",
+      "options": [
+        "Jyestha",
+        "Uttara-Shadha",
+        "Moola (Mool)",
+        "Poorva-Shadha"
+      ],
+      "correctIndex": 2,
+      "explanation": "#19 = Moola (Mool).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q74",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #20 is:",
+      "options": [
+        "Poorva-Shadha",
+        "Shravana",
+        "Uttara-Shadha",
+        "Moola"
+      ],
+      "correctIndex": 0,
+      "explanation": "#20 = Poorva-Shadha (Purva Ashadha).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q75",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #21 is:",
+      "options": [
+        "Shravana",
+        "Uttara-Shadha",
+        "Poorva-Shadha",
+        "Dhanishtha"
+      ],
+      "correctIndex": 1,
+      "explanation": "#21 = Uttara-Shadha (Uttara Ashadha).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q76",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #22 is:",
+      "options": [
+        "Uttara-Shadha",
+        "Shatbhisha",
+        "Shravana",
+        "Dhanishtha"
+      ],
+      "correctIndex": 2,
+      "explanation": "#22 = Shravana.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q77",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #23 is:",
+      "options": [
+        "Shatbhisha",
+        "Poorva-Bhadrapada",
+        "Shravana",
+        "Dhanishtha"
+      ],
+      "correctIndex": 3,
+      "explanation": "#23 = Dhanishtha.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q78",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #24 is:",
+      "options": [
+        "Shatbhisha",
+        "Poorva-Bhadrapada",
+        "Uttara-Bhadrapada",
+        "Dhanishtha"
+      ],
+      "correctIndex": 0,
+      "explanation": "#24 = Shatbhisha (Shatabhisha).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q79",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #25 is:",
+      "options": [
+        "Revati",
+        "Poorva-Bhadrapada",
+        "Shatbhisha",
+        "Uttara-Bhadrapada"
+      ],
+      "correctIndex": 1,
+      "explanation": "#25 = Poorva-Bhadrapada (Purva Bhadrapada).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q80",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #26 is:",
+      "options": [
+        "Uttara-Bhadrapada",
+        "Poorva-Bhadrapada",
+        "Shravana",
+        "Revati"
+      ],
+      "correctIndex": 0,
+      "explanation": "#26 = Uttara-Bhadrapada (Uttara Bhadrapada).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q81",
+      "topic": "Nakshatras — Names by Position",
+      "stem": "Nakshatra #27 (the last) is:",
+      "options": [
+        "Ashwini",
+        "Revati",
+        "Shatbhisha",
+        "Uttara-Bhadrapada"
+      ],
+      "correctIndex": 1,
+      "explanation": "#27 = Revati.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q82",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Ashwini?",
+      "options": [
+        "Rohini",
+        "Bharni",
+        "Mrigshira",
+        "Kritika"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ashwini (1) → Bharni (2).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q83",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Bharni?",
+      "options": [
+        "Mrigshira",
+        "Ashwini",
+        "Kritika",
+        "Rohini"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bharni (2) → Kritika (3).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q84",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Kritika?",
+      "options": [
+        "Mrigshira",
+        "Bharni",
+        "Ardra",
+        "Rohini"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kritika (3) → Rohini (4).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q85",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Rohini?",
+      "options": [
+        "Ardra",
+        "Kritika",
+        "Punarvasu",
+        "Mrigshira"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rohini (4) → Mrigshira (5).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q86",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Mrigshira?",
+      "options": [
+        "Rohini",
+        "Punarvasu",
+        "Ardra",
+        "Pushya"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mrigshira (5) → Ardra (6).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q87",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Ardra?",
+      "options": [
+        "Pushya",
+        "Punarvasu",
+        "Mrigshira",
+        "Ashlesha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ardra (6) → Punarvasu (7).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q88",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Punarvasu?",
+      "options": [
+        "Magha",
+        "Ardra",
+        "Pushya",
+        "Ashlesha"
+      ],
+      "correctIndex": 2,
+      "explanation": "Punarvasu (7) → Pushya (8).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q89",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Pushya?",
+      "options": [
+        "Magha",
+        "Aashlesha (Ashlesha)",
+        "Poorva-Falguni",
+        "Punarvasu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pushya (8) → Ashlesha (9).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q90",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Ashlesha?",
+      "options": [
+        "Poorva-Falguni",
+        "Magha",
+        "Hast",
+        "Pushya"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ashlesha (9) → Magha (10).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q91",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Magha?",
+      "options": [
+        "Ashlesha",
+        "Poorva-Falguni",
+        "Hast",
+        "Uttara-Falguni"
+      ],
+      "correctIndex": 1,
+      "explanation": "Magha (10) → Poorva-Falguni (11).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q92",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Poorva-Falguni?",
+      "options": [
+        "Uttara-Falguni",
+        "Magha",
+        "Chitra",
+        "Hast"
+      ],
+      "correctIndex": 0,
+      "explanation": "Poorva-Falguni (11) → Uttara-Falguni (12).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q93",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Uttara-Falguni?",
+      "options": [
+        "Poorva-Falguni",
+        "Chitra",
+        "Swati",
+        "Hast"
+      ],
+      "correctIndex": 3,
+      "explanation": "Uttara-Falguni (12) → Hast (13).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q94",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Hast?",
+      "options": [
+        "Vishakha",
+        "Chitra",
+        "Uttara-Falguni",
+        "Swati"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hast (13) → Chitra (14).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q95",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Chitra?",
+      "options": [
+        "Anuradha",
+        "Swati",
+        "Hast",
+        "Vishakha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chitra (14) → Swati (15).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q96",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Swati?",
+      "options": [
+        "Vishakha",
+        "Anuradha",
+        "Jyestha",
+        "Chitra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Swati (15) → Vishakha (16).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q97",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Vishakha?",
+      "options": [
+        "Swati",
+        "Moola",
+        "Anuradha",
+        "Jyestha"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vishakha (16) → Anuradha (17).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q98",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Anuradha?",
+      "options": [
+        "Vishakha",
+        "Poorva-Shadha",
+        "Moola",
+        "Jyestha"
+      ],
+      "correctIndex": 3,
+      "explanation": "Anuradha (17) → Jyestha (18).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q99",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Jyestha?",
+      "options": [
+        "Uttara-Shadha",
+        "Poorva-Shadha",
+        "Moola (Mool)",
+        "Anuradha"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jyestha (18) → Moola (19).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q100",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Moola?",
+      "options": [
+        "Uttara-Shadha",
+        "Shravana",
+        "Poorva-Shadha",
+        "Jyestha"
+      ],
+      "correctIndex": 2,
+      "explanation": "Moola (19) → Poorva-Shadha (20).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q101",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Poorva-Shadha?",
+      "options": [
+        "Dhanishtha",
+        "Shravana",
+        "Uttara-Shadha",
+        "Moola"
+      ],
+      "correctIndex": 2,
+      "explanation": "Poorva-Shadha (20) → Uttara-Shadha (21).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q102",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Uttara-Shadha?",
+      "options": [
+        "Dhanishtha",
+        "Shatbhisha",
+        "Shravana",
+        "Poorva-Shadha"
+      ],
+      "correctIndex": 2,
+      "explanation": "Uttara-Shadha (21) → Shravana (22).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q103",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Shravana?",
+      "options": [
+        "Shatbhisha",
+        "Poorva-Bhadrapada",
+        "Uttara-Shadha",
+        "Dhanishtha"
+      ],
+      "correctIndex": 3,
+      "explanation": "Shravana (22) → Dhanishtha (23).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q104",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Dhanishtha?",
+      "options": [
+        "Poorva-Bhadrapada",
+        "Shatbhisha",
+        "Revati",
+        "Shravana"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dhanishtha (23) → Shatbhisha (24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q105",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Shatbhisha?",
+      "options": [
+        "Revati",
+        "Uttara-Bhadrapada",
+        "Poorva-Bhadrapada",
+        "Dhanishtha"
+      ],
+      "correctIndex": 2,
+      "explanation": "Shatbhisha (24) → Poorva-Bhadrapada (25).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q106",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Poorva-Bhadrapada?",
+      "options": [
+        "Ashwini",
+        "Uttara-Bhadrapada",
+        "Revati",
+        "Shatbhisha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Poorva-Bhadrapada (25) → Uttara-Bhadrapada (26).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q107",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately AFTER Uttara-Bhadrapada?",
+      "options": [
+        "Revati",
+        "Poorva-Bhadrapada",
+        "Shatbhisha",
+        "Ashwini"
+      ],
+      "correctIndex": 0,
+      "explanation": "Uttara-Bhadrapada (26) → Revati (27).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q108",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "After Revati, the Nakshatra cycle restarts with which Nakshatra?",
+      "options": [
+        "Rohini",
+        "Ashwini",
+        "Bharni",
+        "Kritika"
+      ],
+      "correctIndex": 1,
+      "explanation": "After Revati (27) → cycle restarts at Ashwini (1).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q109",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately BEFORE Mrigshira?",
+      "options": [
+        "Rohini",
+        "Ardra",
+        "Punarvasu",
+        "Bharni"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rohini (4) → Mrigshira (5).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q110",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately BEFORE Pushya?",
+      "options": [
+        "Magha",
+        "Ardra",
+        "Ashlesha",
+        "Punarvasu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Punarvasu (7) → Pushya (8).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q111",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately BEFORE Hast?",
+      "options": [
+        "Chitra",
+        "Poorva-Falguni",
+        "Uttara-Falguni",
+        "Magha"
+      ],
+      "correctIndex": 2,
+      "explanation": "Uttara-Falguni (12) → Hast (13).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q112",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately BEFORE Anuradha?",
+      "options": [
+        "Jyestha",
+        "Swati",
+        "Moola",
+        "Vishakha"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vishakha (16) → Anuradha (17).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q113",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately BEFORE Moola?",
+      "options": [
+        "Uttara-Shadha",
+        "Jyestha",
+        "Poorva-Shadha",
+        "Anuradha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jyestha (18) → Moola (19).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q114",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately BEFORE Shravana?",
+      "options": [
+        "Dhanishtha",
+        "Poorva-Shadha",
+        "Moola",
+        "Uttara-Shadha"
+      ],
+      "correctIndex": 3,
+      "explanation": "Uttara-Shadha (21) → Shravana (22).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q115",
+      "topic": "Nakshatras — Sequence (Before/After)",
+      "stem": "Which Nakshatra comes immediately BEFORE Revati?",
+      "options": [
+        "Poorva-Bhadrapada",
+        "Shatbhisha",
+        "Uttara-Bhadrapada",
+        "Ashwini"
+      ],
+      "correctIndex": 2,
+      "explanation": "Uttara-Bhadrapada (26) → Revati (27).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q116",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Ashwini Nakshatra?",
+      "options": [
+        "Ketu",
+        "Sun",
+        "Mars",
+        "Venus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ashwini (#1) is ruled by Ketu.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q117",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Bharni Nakshatra?",
+      "options": [
+        "Venus",
+        "Sun",
+        "Mars",
+        "Moon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bharni (#2) is ruled by Venus (Shukra).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q118",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Kritika Nakshatra?",
+      "options": [
+        "Sun",
+        "Mars",
+        "Moon",
+        "Mercury"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kritika (#3) is ruled by Sun (Surya).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q119",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Rohini Nakshatra?",
+      "options": [
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Venus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rohini (#4) is ruled by Moon (Chandra). Also known as Krishna's Nakshatra.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q120",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Mrigshira Nakshatra?",
+      "options": [
+        "Saturn",
+        "Mars",
+        "Rahu",
+        "Jupiter"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mrigshira (#5) is ruled by Mars (Mangal).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q121",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Ardra (Aardra) Nakshatra?",
+      "options": [
+        "Jupiter",
+        "Mars",
+        "Rahu",
+        "Saturn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ardra (#6) is ruled by Rahu.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q122",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Punarvasu Nakshatra?",
+      "options": [
+        "Jupiter",
+        "Mercury",
+        "Rahu",
+        "Saturn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Punarvasu (#7) is ruled by Jupiter (Guru).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q123",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Pushya Nakshatra?",
+      "options": [
+        "Saturn",
+        "Mars",
+        "Mercury",
+        "Jupiter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pushya (#8) is ruled by Saturn (Shani).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q124",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Ashlesha (Aashlesha) Nakshatra?",
+      "options": [
+        "Saturn",
+        "Ketu",
+        "Mercury",
+        "Jupiter"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ashlesha (#9) is ruled by Mercury (Budha).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q125",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Magha Nakshatra?",
+      "options": [
+        "Sun",
+        "Mars",
+        "Venus",
+        "Ketu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Magha (#10) is ruled by Ketu. (Same lord as Ashwini and Moola — every 9th Nakshatra shares a lord.)",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q126",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Poorva-Falguni Nakshatra?",
+      "options": [
+        "Mercury",
+        "Mars",
+        "Sun",
+        "Venus"
+      ],
+      "correctIndex": 3,
+      "explanation": "Poorva-Falguni (#11) is ruled by Venus.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q127",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Uttara-Falguni Nakshatra?",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Sun",
+        "Moon"
+      ],
+      "correctIndex": 2,
+      "explanation": "Uttara-Falguni (#12) is ruled by Sun.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q128",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Hast (Hasta) Nakshatra?",
+      "options": [
+        "Mars",
+        "Saturn",
+        "Moon",
+        "Mercury"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hast (#13) is ruled by Moon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q129",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Chitra Nakshatra?",
+      "options": [
+        "Mercury",
+        "Rahu",
+        "Mars",
+        "Saturn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chitra (#14) is ruled by Mars.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q130",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Swati Nakshatra?",
+      "options": [
+        "Mercury",
+        "Jupiter",
+        "Saturn",
+        "Rahu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Swati (#15) is ruled by Rahu.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q131",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Vishakha Nakshatra?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Mercury",
+        "Mars"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vishakha (#16) is ruled by Jupiter.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q132",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Anuradha Nakshatra?",
+      "options": [
+        "Jupiter",
+        "Rahu",
+        "Mercury",
+        "Saturn"
+      ],
+      "correctIndex": 3,
+      "explanation": "Anuradha (#17) is ruled by Saturn.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q133",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Jyestha Nakshatra?",
+      "options": [
+        "Ketu",
+        "Mercury",
+        "Mars",
+        "Saturn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jyestha (#18) is ruled by Mercury.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q134",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Moola (Mool) Nakshatra?",
+      "options": [
+        "Saturn",
+        "Mars",
+        "Mercury",
+        "Ketu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Moola (#19) is ruled by Ketu.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q135",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Poorva-Shadha Nakshatra?",
+      "options": [
+        "Venus",
+        "Jupiter",
+        "Sun",
+        "Mars"
+      ],
+      "correctIndex": 0,
+      "explanation": "Poorva-Shadha (#20) is ruled by Venus.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q136",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Uttara-Shadha Nakshatra?",
+      "options": [
+        "Sun",
+        "Moon",
+        "Venus",
+        "Mars"
+      ],
+      "correctIndex": 0,
+      "explanation": "Uttara-Shadha (#21) is ruled by Sun.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q137",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Shravana Nakshatra?",
+      "options": [
+        "Saturn",
+        "Mercury",
+        "Moon",
+        "Mars"
+      ],
+      "correctIndex": 2,
+      "explanation": "Shravana (#22) is ruled by Moon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q138",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Dhanishtha Nakshatra?",
+      "options": [
+        "Saturn",
+        "Mars",
+        "Mercury",
+        "Rahu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dhanishtha (#23) is ruled by Mars.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q139",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Shatbhisha (Shatabhisha) Nakshatra?",
+      "options": [
+        "Mercury",
+        "Rahu",
+        "Jupiter",
+        "Saturn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Shatbhisha (#24) is ruled by Rahu.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q140",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Poorva-Bhadrapada Nakshatra?",
+      "options": [
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Saturn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Poorva-Bhadrapada (#25) is ruled by Jupiter.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q141",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Uttara-Bhadrapada Nakshatra?",
+      "options": [
+        "Mars",
+        "Mercury",
+        "Rahu",
+        "Saturn"
+      ],
+      "correctIndex": 3,
+      "explanation": "Uttara-Bhadrapada (#26) is ruled by Saturn.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q142",
+      "topic": "Nakshatras — Lords",
+      "stem": "Lord of Revati Nakshatra?",
+      "options": [
+        "Ketu",
+        "Jupiter",
+        "Saturn",
+        "Mercury"
+      ],
+      "correctIndex": 3,
+      "explanation": "Revati (#27) is ruled by Mercury.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q143",
+      "topic": "Nakshatras — Reverse Lord Lookup",
+      "stem": "Which 3 Nakshatras are ruled by Ketu?",
+      "options": [
+        "Kritika, Uttara-Falguni, Uttara-Shadha",
+        "Ashwini, Magha, Moola",
+        "Bharni, Poorva-Falguni, Poorva-Shadha",
+        "Rohini, Hast, Shravana"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ketu rules Nakshatras #1, #10, #19: Ashwini, Magha, Moola.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "m0-q144",
+      "topic": "Nakshatras — Reverse Lord Lookup",
+      "stem": "Which 3 Nakshatras are ruled by Venus?",
+      "options": [
+        "Kritika, Uttara-Falguni, Uttara-Shadha",
+        "Ashwini, Magha, Moola",
+        "Rohini, Hast, Shravana",
+        "Bharni, Poorva-Falguni, Poorva-Shadha"
+      ],
+      "correctIndex": 3,
+      "explanation": "Venus rules #2, #11, #20: Bharni, Poorva-Falguni, Poorva-Shadha.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "m0-q145",
+      "topic": "Nakshatras — Reverse Lord Lookup",
+      "stem": "Which 3 Nakshatras are ruled by the Sun?",
+      "options": [
+        "Rohini, Hast, Shravana",
+        "Mrigshira, Chitra, Dhanishtha",
+        "Bharni, Poorva-Falguni, Poorva-Shadha",
+        "Kritika, Uttara-Falguni, Uttara-Shadha"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sun rules #3, #12, #21: Kritika, Uttara-Falguni, Uttara-Shadha.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "m0-q146",
+      "topic": "Nakshatras — Reverse Lord Lookup",
+      "stem": "Which 3 Nakshatras are ruled by the Moon?",
+      "options": [
+        "Bharni, Poorva-Falguni, Poorva-Shadha",
+        "Mrigshira, Chitra, Dhanishtha",
+        "Ashwini, Magha, Moola",
+        "Rohini, Hast, Shravana"
+      ],
+      "correctIndex": 3,
+      "explanation": "Moon rules #4, #13, #22: Rohini, Hast, Shravana.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "m0-q147",
+      "topic": "Nakshatras — Reverse Lord Lookup",
+      "stem": "Which 3 Nakshatras are ruled by Mars?",
+      "options": [
+        "Punarvasu, Vishakha, Poorva-Bhadrapada",
+        "Kritika, Uttara-Falguni, Uttara-Shadha",
+        "Ardra, Swati, Shatbhisha",
+        "Mrigshira, Chitra, Dhanishtha"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mars rules #5, #14, #23: Mrigshira, Chitra, Dhanishtha.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "m0-q148",
+      "topic": "Nakshatras — Reverse Lord Lookup",
+      "stem": "Which 3 Nakshatras are ruled by Rahu?",
+      "options": [
+        "Punarvasu, Vishakha, Poorva-Bhadrapada",
+        "Ardra, Swati, Shatbhisha",
+        "Pushya, Anuradha, Uttara-Bhadrapada",
+        "Mrigshira, Chitra, Dhanishtha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rahu rules #6, #15, #24: Ardra, Swati, Shatbhisha.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "m0-q149",
+      "topic": "Nakshatras — Reverse Lord Lookup",
+      "stem": "Which 3 Nakshatras are ruled by Jupiter?",
+      "options": [
+        "Pushya, Anuradha, Uttara-Bhadrapada",
+        "Ashlesha, Jyestha, Revati",
+        "Ardra, Swati, Shatbhisha",
+        "Punarvasu, Vishakha, Poorva-Bhadrapada"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jupiter rules #7, #16, #25: Punarvasu, Vishakha, Poorva-Bhadrapada.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "m0-q150",
+      "topic": "Nakshatras — Reverse Lord Lookup",
+      "stem": "Which 3 Nakshatras are ruled by Saturn?",
+      "options": [
+        "Ardra, Swati, Shatbhisha",
+        "Ashlesha, Jyestha, Revati",
+        "Punarvasu, Vishakha, Poorva-Bhadrapada",
+        "Pushya, Anuradha, Uttara-Bhadrapada"
+      ],
+      "correctIndex": 3,
+      "explanation": "Saturn rules #8, #17, #26: Pushya, Anuradha, Uttara-Bhadrapada.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "m0-q151",
+      "topic": "Nakshatras — Reverse Lord Lookup",
+      "stem": "Which 3 Nakshatras are ruled by Mercury?",
+      "options": [
+        "Rohini, Hast, Shravana",
+        "Ashlesha, Jyestha, Revati",
+        "Pushya, Anuradha, Uttara-Bhadrapada",
+        "Bharni, Poorva-Falguni, Poorva-Shadha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mercury rules #9, #18, #27: Ashlesha, Jyestha, Revati.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "m0-q152",
+      "topic": "Nakshatras — Lordship Pattern",
+      "stem": "The Nakshatra lordship pattern repeats every how many Nakshatras?",
+      "options": [
+        "9",
+        "7",
+        "3",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "There are 9 dasha-lords distributed across 27 Nakshatras → each lord owns 3 Nakshatras spaced 9 apart.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q153",
+      "topic": "Nakshatras — Lordship Pattern",
+      "stem": "Ashwini (#1), Magha (#10), and Moola (#19) all share the same Nakshatra lord. Which one?",
+      "options": [
+        "Sun",
+        "Ketu",
+        "Mars",
+        "Saturn"
+      ],
+      "correctIndex": 1,
+      "explanation": "All three are ruled by Ketu — 1, 10, 19 are 9 apart.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q154",
+      "topic": "Nakshatras — Lordship Pattern",
+      "stem": "Bharni (#2), Poorva-Falguni (#11), and Poorva-Shadha (#20) all share which lord?",
+      "options": [
+        "Venus",
+        "Jupiter",
+        "Moon",
+        "Sun"
+      ],
+      "correctIndex": 0,
+      "explanation": "All three are ruled by Venus.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q155",
+      "topic": "Nakshatras — Lordship Pattern",
+      "stem": "Rohini, Hast, and Shravana all share which Nakshatra lord?",
+      "options": [
+        "Mercury",
+        "Mars",
+        "Saturn",
+        "Moon"
+      ],
+      "correctIndex": 3,
+      "explanation": "All three are ruled by Moon (positions 4, 13, 22).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q156",
+      "topic": "Nakshatras — Lordship Pattern",
+      "stem": "Pushya, Anuradha, and Uttara-Bhadrapada all share which lord?",
+      "options": [
+        "Mercury",
+        "Mars",
+        "Saturn",
+        "Jupiter"
+      ],
+      "correctIndex": 2,
+      "explanation": "All three are ruled by Saturn (positions 8, 17, 26).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q157",
+      "topic": "Nakshatras — Lordship Pattern",
+      "stem": "Ashlesha, Jyestha, and Revati all share which Nakshatra lord?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Mercury",
+        "Ketu"
+      ],
+      "correctIndex": 2,
+      "explanation": "All three are ruled by Mercury (positions 9, 18, 27).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q158",
+      "topic": "Nakshatras — Sign Placement",
+      "stem": "In which sign does Ashwini Nakshatra fall (the first 13°20')?",
+      "options": [
+        "Pisces",
+        "Aries",
+        "Taurus",
+        "Cancer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ashwini is the first Nakshatra and spans 0°–13°20' of Aries.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q159",
+      "topic": "Nakshatras — Sign Placement",
+      "stem": "In which sign does Magha Nakshatra (the 10th) begin?",
+      "options": [
+        "Leo",
+        "Cancer",
+        "Virgo",
+        "Libra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Magha is the first Nakshatra of Leo (the second fire-row start, mapped 1-5-9).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q160",
+      "topic": "Nakshatras — Sign Placement",
+      "stem": "In which sign does Moola Nakshatra (the 19th) begin?",
+      "options": [
+        "Capricorn",
+        "Sagittarius",
+        "Scorpio",
+        "Pisces"
+      ],
+      "correctIndex": 1,
+      "explanation": "Moola is the first Nakshatra of Sagittarius (third fire-row start).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q161",
+      "topic": "Nakshatras — Sign Placement",
+      "stem": "In which sign does Revati Nakshatra (the 27th, last) fall?",
+      "options": [
+        "Capricorn",
+        "Pisces",
+        "Aries",
+        "Aquarius"
+      ],
+      "correctIndex": 1,
+      "explanation": "Revati is the last Nakshatra of Pisces (the last water sign).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "m0-q162",
+      "topic": "Nakshatras — Sign Placement",
+      "stem": "Per the Session 4 shortcut, the 3 'starting' Dand-Mool Nakshatras are:",
+      "options": [
+        "Ashlesha, Jyestha, Revati",
+        "Ashwini, Magha, Moola",
+        "Bharni, Poorva-Falguni, Poorva-Shadha",
+        "Kritika, Uttara-Falguni, Uttara-Shadha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ashwini / Magha / Moola sit at the START of each fire-row (signs 1, 5, 9).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "m0-q163",
+      "topic": "Nakshatras — Sign Placement",
+      "stem": "Per the Session 4 shortcut, the 3 'ending' Dand-Mool Nakshatras are:",
+      "options": [
+        "Bharni, Poorva-Falguni, Poorva-Shadha",
+        "Ashwini, Magha, Moola",
+        "Kritika, Uttara-Falguni, Uttara-Shadha",
+        "Ashlesha, Jyestha, Revati"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ashlesha / Jyestha / Revati sit at the END of each water-row (signs 4, 8, 12).",
+      "difficulty": "medium"
+    }
+  ]
+}

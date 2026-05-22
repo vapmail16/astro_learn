@@ -1,0 +1,139 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  ADMIN
+  LEARNER
+}
+
+enum McqStatus {
+  draft
+  published
+}
+
+model User {
+  id           String   @id @default(uuid()) @db.Uuid
+  email        String   @unique
+  passwordHash String   @map("password_hash")
+  role         Role     @default(LEARNER)
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  uploads            Upload[]
+  cycles             UserMcqCycle[]
+  mainAttempts       UserMainAttempt[]
+
+  @@map("users")
+}
+
+model Topic {
+  id        String   @id @default(uuid()) @db.Uuid
+  name      String
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  notes     StudyNote[]
+
+  @@map("topics")
+}
+
+model StudyNote {
+  id        String    @id @default(uuid()) @db.Uuid
+  topicId   String    @map("topic_id") @db.Uuid
+  title     String
+  blocks    Json      @default("[]")
+  sortOrder Int       @default(0) @map("sort_order")
+  deletedAt DateTime? @map("deleted_at")
+  createdAt DateTime  @default(now()) @map("created_at")
+  updatedAt DateTime  @updatedAt @map("updated_at")
+
+  topic     Topic        @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  questions McqQuestion[]
+
+  @@index([topicId])
+  @@map("study_notes")
+}
+
+model Upload {
+  id          String   @id @default(uuid()) @db.Uuid
+  ownerUserId String   @map("owner_user_id") @db.Uuid
+  mimeType    String   @map("mime_type")
+  byteSize    Int      @map("byte_size")
+  storageKey  String   @unique @map("storage_key")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  owner       User     @relation(fields: [ownerUserId], references: [id], onDelete: Cascade)
+
+  @@index([ownerUserId])
+  @@map("uploads")
+}
+
+model McqQuestion {
+  id           String    @id @default(uuid()) @db.Uuid
+  noteId       String    @map("note_id") @db.Uuid
+  stem         String
+  options      String[]
+  correctIndex Int       @map("correct_index")
+  explanation  String?
+  status       McqStatus @default(draft)
+  deletedAt    DateTime? @map("deleted_at")
+  // Stable id from metadata JSON packs (e.g. s1-q01); used for idempotent imports
+  externalId   String?   @unique @map("external_id")
+  createdAt    DateTime  @default(now()) @map("created_at")
+  updatedAt    DateTime  @updatedAt @map("updated_at")
+
+  note         StudyNote         @relation(fields: [noteId], references: [id], onDelete: Cascade)
+  mainAttempts UserMainAttempt[]
+
+  @@index([noteId])
+  @@index([status])
+  @@map("mcq_questions")
+}
+
+model UserMcqCycle {
+  id            String   @id @default(uuid()) @db.Uuid
+  userId        String   @map("user_id") @db.Uuid
+  scopeKey      String   @map("scope_key")
+  orderedIds    String[] @map("ordered_ids") @db.Uuid
+  nextIndex     Int      @default(0) @map("next_index")
+  scopeRevision Int      @default(1) @map("scope_revision")
+  cycleOrdinal  Int      @default(1) @map("cycle_ordinal")
+  createdAt     DateTime @default(now()) @map("created_at")
+  updatedAt     DateTime @updatedAt @map("updated_at")
+
+  user          User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  attempts      UserMainAttempt[]
+
+  @@unique([userId, scopeKey])
+  @@index([userId])
+  @@index([scopeKey])
+  @@map("user_mcq_cycles")
+}
+
+model UserMainAttempt {
+  id              String   @id @default(uuid()) @db.Uuid
+  userId          String   @map("user_id") @db.Uuid
+  cycleId         String   @map("cycle_id") @db.Uuid
+  questionId      String   @map("question_id") @db.Uuid
+  chosenIndex     Int      @map("chosen_index")
+  correct         Boolean
+  clientAttemptId String   @unique @map("client_attempt_id") @db.Uuid
+  startedAtMs     BigInt?  @map("started_at_ms")
+  createdAt       DateTime @default(now()) @map("created_at")
+
+  user            User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  cycle           UserMcqCycle @relation(fields: [cycleId], references: [id], onDelete: Cascade)
+  question        McqQuestion  @relation(fields: [questionId], references: [id], onDelete: Restrict)
+
+  @@unique([cycleId, questionId])
+  @@index([userId])
+  @@index([cycleId])
+  @@index([questionId])
+  @@map("user_main_attempts")
+}

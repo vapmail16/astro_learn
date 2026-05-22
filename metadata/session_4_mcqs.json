@@ -1,0 +1,753 @@
+{
+  "session": 4,
+  "sessionTitle": "Nakshatra Shortcut Method, Characteristics & Vimshottari Years",
+  "noteTitle": "Session 4",
+  "version": "0.1.0-draft",
+  "sourceFiles": [
+    "session_4"
+  ],
+  "questions": [
+    {
+      "id": "s4-q01",
+      "topic": "Element of Rashis",
+      "stem": "Per Session 4's shortcut layout, which Rashis are FIRE-element?",
+      "options": [
+        "Signs 2, 6, 10",
+        "Signs 4, 8, 12",
+        "Signs 1, 5, 9",
+        "Signs 3, 7, 11"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 4: '1, 5, 9 → FIRE Element Rashi.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q02",
+      "topic": "Element of Rashis",
+      "stem": "Which Rashis are EARTH-element per Session 4?",
+      "options": [
+        "4, 8, 12",
+        "1, 5, 9",
+        "2, 6, 10",
+        "3, 7, 11"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 4: '2, 6, 10 → Earth Element Rashi.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q03",
+      "topic": "Element of Rashis",
+      "stem": "Which Rashis are AIR-element per Session 4?",
+      "options": [
+        "3, 7, 11",
+        "1, 5, 9",
+        "2, 6, 10",
+        "4, 8, 12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 4: '3, 7, 11 → AIR Element Rashi.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q04",
+      "topic": "Element of Rashis",
+      "stem": "Which Rashis are WATER-element per Session 4?",
+      "options": [
+        "1, 5, 9",
+        "3, 7, 11",
+        "2, 6, 10",
+        "4, 8, 12"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 4: '4, 8, 12 → Water Element Rashi.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q05",
+      "topic": "Dand-Mool Nakshatras",
+      "stem": "Per Session 4, Dand-Mool Nakshatras are those that are located:",
+      "options": [
+        "At the starting or end of the sign row",
+        "Only those ruled by Moon",
+        "Only in fire signs",
+        "Only in the middle of each sign row"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 4: 'Dand Mool — Nakshatra — are the Nakshatra which are at the starting or end of the sign row.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q06",
+      "topic": "Dand-Mool Nakshatras",
+      "stem": "Which of these is named in Session 4 as a Dand-Mool Nakshatra at the END of a sign row?",
+      "options": [
+        "Magha",
+        "Mool",
+        "Ashwini",
+        "Ashlesha"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 4 lists Ashwini / Magha / Mool at the START and Ashlesha / Jyestha / Revati at the END of the sign rows.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q07",
+      "topic": "Dand-Mool Nakshatras",
+      "stem": "Which is named as a Dand-Mool Nakshatra at the START of a sign row in Session 4?",
+      "options": [
+        "Jyestha",
+        "Magha",
+        "Revati",
+        "Ashlesha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4 lists Ashwini, Magha, Mool at the start of the sign rows.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q08",
+      "topic": "Birth Nakshatra",
+      "stem": "What does Session 4 define as a person's main / birth Nakshatra?",
+      "options": [
+        "The Nakshatra of the Lagna",
+        "The Nakshatra the Moon is in at birth",
+        "The Nakshatra closest to the Ascendant degree",
+        "The Nakshatra the Sun is in at birth"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4: 'Birth time moon went to which Nakshatra — is your main Nakshatra.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q09",
+      "topic": "Late-degree Rashi Risk",
+      "stem": "What does Session 4 warn about a person born with the ascendant at, say, 29°56'17\" of a sign?",
+      "options": [
+        "They will have a long lifespan with no health issues",
+        "There is no significance",
+        "They are in the closing period of the Rashi — likely health issues and possibly birth-time diseases",
+        "They will be exceptionally wealthy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 4: 'If someone is born with ascendent 29 Degree 56' and 17'' then he will have issues health issues … almost closing period of the Rashi … birth time diseases.'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s4-q10",
+      "topic": "Navamsha (D9)",
+      "stem": "Navamsha (D9) is defined in Session 4 as:",
+      "options": [
+        "Half of a Rashi",
+        "1/27th part of a Rashi",
+        "1/9th part of a Rashi",
+        "1/10th part of a Rashi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 4: 'Navamsh — 9th part of a Rashi / divide Rashi in 9 parts.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q11",
+      "topic": "Navamsha (D9)",
+      "stem": "What is the angular value of one Navamsha?",
+      "options": [
+        "1°40'",
+        "6°40'",
+        "3°20'",
+        "13°20'"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 4: '1 Navmansh Value is 3 Degree 20'.' (30° ÷ 9 = 3°20'.) — note this coincides with 1 Charan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q12",
+      "topic": "Dashmansh (D10)",
+      "stem": "Dashmansh refers to which divisional fraction of a Rashi?",
+      "options": [
+        "1/30th",
+        "1/10th",
+        "1/12th",
+        "1/9th"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4: 'Dashmansh — 10th' (i.e., D10, 10th division of Rashi).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q13",
+      "topic": "Problematic Nakshatras",
+      "stem": "Per Session 4, which set is called out as the 'worst' / most problematic Nakshatras?",
+      "options": [
+        "Pushya, Anuradha, Uttara Phalguni",
+        "Mool, Ashlesha, Jyestha",
+        "Ashwini, Bharni, Kritika",
+        "Rohini, Magha, Revati"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4: 'Problematic Nakshatra — Mool, Ashlesha, Jyestha — they are worst.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q14",
+      "topic": "Mool Charan Effects",
+      "stem": "In Session 4's table, the 1st Charan of Mool Nakshatra indicates:",
+      "options": [
+        "Death of father",
+        "Loss of property",
+        "Loss of wealth",
+        "Death of mother"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 4 table: Mool — 1st Charan: death of father; 2nd: death of mother; 3rd: loss of wealth; 4th: loss of property.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s4-q15",
+      "topic": "Ashlesha Charan Effects",
+      "stem": "Per Session 4's table, the 3rd Charan of Ashlesha indicates:",
+      "options": [
+        "Death of mother",
+        "Loss of brother",
+        "Death of father",
+        "Loss of wealth"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 4 table: Ashlesha — 1st: loss of wealth, 2nd: loss of brother, 3rd: death of mother, 4th: death of father.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s4-q16",
+      "topic": "Remedy",
+      "stem": "Per Session 4, the principal remedy for negative Charan effects in these Nakshatras is:",
+      "options": [
+        "Gayatri Mantra",
+        "Hanuman Chalisa Path",
+        "Mool Shanti Puja",
+        "Mahamrityunjaya Jap"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 4: 'Remedy — Mool Shanti Puja.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q17",
+      "topic": "Coordinate Order",
+      "stem": "What order does Session 4 use for expressing a planet's position (Sanskrit terms)?",
+      "options": [
+        "Vikala → Kala → Ansh → Rashi",
+        "Rashi → Charan → Nakshatra → Ansh",
+        "Ansh → Rashi → Kala → Vikala",
+        "Rashi → Ansh → Kala → Vikala"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 4: 'RASHI > ANSH > Kala > VIKALA' = 'RASHI > DEGREE > MINUTES > SECONDS.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q18",
+      "topic": "Coordinate Order",
+      "stem": "In the same Session 4 notation, 'Ansh' corresponds to which standard angular unit?",
+      "options": [
+        "Sign",
+        "Second",
+        "Minute",
+        "Degree"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 4 maps: Rashi → sign, Ansh → degree, Kala → minute, Vikala → second.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q19",
+      "topic": "Coordinate Order",
+      "stem": "'Vikala' in Session 4's notation corresponds to:",
+      "options": [
+        "Degree",
+        "Minute",
+        "Second",
+        "Sign"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vikala = second.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q20",
+      "topic": "Malefic Transit Remedy",
+      "stem": "Per Session 4, if a malefic planet is in the 6th, 8th, or 12th house, what is the suggested remedy approach?",
+      "options": [
+        "Pray to the planet itself",
+        "Pray to the Nakshatra lord",
+        "Only daan can help",
+        "No remedy is possible"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4: 'If malefic planet is in 6 8 12 house then you can pray for the Nakshatra lord.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q21",
+      "topic": "Nakshatra Lords — Ashwini",
+      "stem": "Ashwini Nakshatra is ruled by which planet?",
+      "options": [
+        "Mars",
+        "Venus",
+        "Ketu",
+        "Sun"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 4 table: Ashwini — Lord: Ketu. (Also matches the 27-Nakshatra lordship table.)",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q22",
+      "topic": "Nakshatra Lords — Bharni",
+      "stem": "Bharni Nakshatra is ruled by:",
+      "options": [
+        "Mars",
+        "Venus (Shukra)",
+        "Saturn",
+        "Mercury"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4 table: Bharni — Lord: Venus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q23",
+      "topic": "Nakshatra Lords — Kritika",
+      "stem": "Kritika Nakshatra is ruled by:",
+      "options": [
+        "Rahu",
+        "Sun",
+        "Saturn",
+        "Mars"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4 table: Kritika — Lord: Sun.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q24",
+      "topic": "Nakshatra Lords — Rohini",
+      "stem": "Rohini Nakshatra is ruled by:",
+      "options": [
+        "Moon",
+        "Mercury",
+        "Venus",
+        "Mars"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 4 table: Rohini — Lord: Moon. (Rohini is also called Lord Krishna's Nakshatra in the notes.)",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q25",
+      "topic": "Nakshatra Lords — Mrigshira",
+      "stem": "Mrigshira Nakshatra is ruled by:",
+      "options": [
+        "Rahu",
+        "Mercury",
+        "Mars",
+        "Saturn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 4 table: Mrigshira — Lord: Mars.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q26",
+      "topic": "Nakshatra Lords — Ardra",
+      "stem": "Ardra Nakshatra is ruled by:",
+      "options": [
+        "Mars",
+        "Rahu",
+        "Ketu",
+        "Saturn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4 table: Ardra — Lord: Rahu. The notes explain that Rahu (illusion) makes any planet entering Ardra incapable of giving good results.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q27",
+      "topic": "Ardra Significance",
+      "stem": "Per Session 4, when transit Sun enters Ardra Nakshatra, what is traditionally indicated?",
+      "options": [
+        "Start of harvest",
+        "Eclipse season",
+        "Start of winter",
+        "Start of monsoon / rainy season"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 4: 'When transit Su goes into Ardra Nakshatra then rainy season starts — this is used to predict monsoon …'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s4-q28",
+      "topic": "Rohini — Special Note",
+      "stem": "Rohini Nakshatra is specially noted in Session 4 as:",
+      "options": [
+        "Lord Krishna's Nakshatra — native capable in '16 kalaye'",
+        "Lord Shiva's Nakshatra",
+        "Lord Hanuman's Nakshatra",
+        "Lord Rama's Nakshatra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 4 table for Rohini: 'Lord Shree Krishna's Nakshatra — He will be capable in 16 kalaye like Krishna.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q29",
+      "topic": "Body Parts — Ashwini",
+      "stem": "Per Session 4's table, Ashwini Nakshatra governs which body part?",
+      "options": [
+        "Hair",
+        "Head / brain",
+        "Hips and lower back",
+        "Knees"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 4 table: Ashwini — Body Parts: Knees.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q30",
+      "topic": "Body Parts — Bharni",
+      "stem": "Bharni Nakshatra's associated body part per Session 4 is:",
+      "options": [
+        "Eyes",
+        "Both legs",
+        "Knees",
+        "Head / brain"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 4 table: Bharni — Body Parts: Head / brain.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q31",
+      "topic": "Body Parts — Rohini",
+      "stem": "Rohini Nakshatra's associated body parts per Session 4 are:",
+      "options": [
+        "Hips",
+        "Both legs",
+        "Spine",
+        "Hair"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4 table: Rohini — Body Parts: Both legs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q32",
+      "topic": "PACE Concept",
+      "stem": "PACE in Session 4 is an acronym for which four ways a planet can affect a house?",
+      "options": [
+        "Power, Aspect, Charan, Element",
+        "Placement, Aspect, Conjunction, Exchange",
+        "Placement, Ansh, Charan, Element",
+        "Position, Angle, Combust, Element"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4: 'P A C E — Placement Ascept conjunction Exchange.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q33",
+      "topic": "PACE Concept — Use",
+      "stem": "When analyzing a house like the 7th, Session 4 says we should check the house lord — specifically NOT just its sign but also its …",
+      "options": [
+        "Position in the Sun chart only",
+        "Nakshatra (and which planet's Nakshatra it sits in)",
+        "Color used in remedies",
+        "Color of stones to be worn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4 example with Venus in 6th: 'Which sign / Rashi Ve is sitting; Which Nakshatra Ve is sitting; Now if Ve is in Ra Nakshatra so that will create issues in marriage.'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s4-q34",
+      "topic": "Marriage Indicators",
+      "stem": "Per Session 4, the primary indicators for marriage are:",
+      "options": [
+        "11th house, D24, D45",
+        "7th house, D9, D30",
+        "5th house, D9, D7",
+        "10th house, D10, D60"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4: 'Marriage — 7th house, D9, D30.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q35",
+      "topic": "Gharbhadisht Dasha",
+      "stem": "What is 'Gharbhadisht Dasha' per Session 4?",
+      "options": [
+        "The starting / running Mahadasha at birth (a balanced portion based on Moon's Nakshatra position)",
+        "A special Yogini Dasha for women only",
+        "The Dasha applicable only after marriage",
+        "The Dasha that runs from age 12 onward"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 4: 'Gharbhadisht dasha which is going on, so when the person is born he does not get full dasha he gets balanced dasha and then it continues.'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s4-q36",
+      "topic": "Gharbhadisht Dasha",
+      "stem": "Per Session 4, if a person's starting (Gharbhadisht) dasha is the 8th house's lord's dasha, life is described as:",
+      "options": [
+        "Smooth and stable",
+        "Free of any major events",
+        "Always full of sudden / unexpected events; the person will be always troubled",
+        "Wealthy but short"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 4: 'If someone got 8th house dasha as starting dasha then whole life will be full of sudden / unexpected events he will be always be troubled.'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s4-q37",
+      "topic": "Balarisht Yoga",
+      "stem": "Balarisht Yoga, as discussed in Session 4, relates to:",
+      "options": [
+        "Marriage delays",
+        "Early death potential between ages 0–12 based on certain Moon combinations",
+        "Wealth in early adulthood",
+        "Educational struggles only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4: 'Balarisht Yoga — 0–12 age, early death based on some combination of Mo.'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s4-q38",
+      "topic": "Classical Survival Rule",
+      "stem": "In classical astrology cited in Session 4, if no planet has a positive aspect on the Moon OR the Ascendant for a newborn, what is the traditional warning?",
+      "options": [
+        "The child will be very wealthy",
+        "The child will not live to see the sunset of the next day",
+        "The child will be physically very strong",
+        "It is a sign of a future king"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4: 'Classical astrology — if no planet have positive aspect on Mo or Ascendant than that kid will not live to see the sunset of the next day.'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s4-q39",
+      "topic": "Vimshottari Years — Ketu",
+      "stem": "How many years does Ketu's Mahadasha last in Vimshottari?",
+      "options": [
+        "6",
+        "10",
+        "17",
+        "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Per the Astromania 27-Nakshatra duration chart used in Session 4: Ketu = 7 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q40",
+      "topic": "Vimshottari Years — Venus",
+      "stem": "How many years does Venus (Shukra) Mahadasha last?",
+      "options": [
+        "19",
+        "20",
+        "18",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vimshottari Dasha: Venus = 20 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q41",
+      "topic": "Vimshottari Years — Sun",
+      "stem": "How many years is the Sun's Mahadasha?",
+      "options": [
+        "16",
+        "10",
+        "7",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vimshottari Dasha: Sun = 6 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q42",
+      "topic": "Vimshottari Years — Moon",
+      "stem": "Moon's Mahadasha length is:",
+      "options": [
+        "17 years",
+        "7 years",
+        "18 years",
+        "10 years"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vimshottari Dasha: Moon = 10 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q43",
+      "topic": "Vimshottari Years — Mars",
+      "stem": "Mars (Mangal) Mahadasha is how many years?",
+      "options": [
+        "6",
+        "7",
+        "16",
+        "19"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vimshottari Dasha: Mars = 7 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q44",
+      "topic": "Vimshottari Years — Rahu",
+      "stem": "Rahu's Mahadasha length is:",
+      "options": [
+        "10 years",
+        "17 years",
+        "18 years",
+        "16 years"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vimshottari Dasha: Rahu = 18 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q45",
+      "topic": "Vimshottari Years — Jupiter",
+      "stem": "Jupiter (Guru) Mahadasha is how many years?",
+      "options": [
+        "16",
+        "7",
+        "19",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vimshottari Dasha: Jupiter = 16 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q46",
+      "topic": "Vimshottari Years — Saturn",
+      "stem": "Saturn (Shani) Mahadasha length is:",
+      "options": [
+        "18 years",
+        "20 years",
+        "19 years",
+        "17 years"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vimshottari Dasha: Saturn = 19 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q47",
+      "topic": "Vimshottari Years — Mercury",
+      "stem": "Mercury (Budh) Mahadasha length is:",
+      "options": [
+        "16 years",
+        "17 years",
+        "10 years",
+        "7 years"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vimshottari Dasha: Mercury = 17 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s4-q48",
+      "topic": "Vimshottari Years — Total",
+      "stem": "What do the Vimshottari Mahadasha periods of all 9 planets sum to (Ketu 7, Venus 20, Sun 6, Moon 10, Mars 7, Rahu 18, Jupiter 16, Saturn 19, Mercury 17)?",
+      "options": [
+        "120 years",
+        "180 years",
+        "108 years",
+        "144 years"
+      ],
+      "correctIndex": 0,
+      "explanation": "7+20+6+10+7+18+16+19+17 = 120. This is the full Vimshottari cycle length.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s4-q49",
+      "topic": "Nakshatra Shortcut Mapping",
+      "stem": "Per Session 4's shortcut method, what nakshatra-charan pattern applies when a planet is in sign 0S (1st sign, Aries) — i.e., row 1, position 1?",
+      "options": [
+        "2, 4, 3",
+        "4, 4, 1",
+        "3, 4, 2",
+        "1, 4, 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4: 'If 0 S then 4 4 1.' (Aries gets 4 of Ashwini + 4 of Bharni + 1 of Kritika.)",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s4-q50",
+      "topic": "Nakshatra Shortcut Mapping",
+      "stem": "Per the shortcut method, sign 11S (Pisces, position 4 of row 3) takes which pattern?",
+      "options": [
+        "4, 4, 1",
+        "2, 4, 3",
+        "3, 4, 2",
+        "1, 4, 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 4: 'If 11 S then 1 4 4.' (Pisces gets 1 of Pūrva Bhādra + 4 of Uttara Bhādra + 4 of Revati.)",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s4-q51",
+      "topic": "Worked Example",
+      "stem": "Per the Session 4 worked example: Sun at 0S, 8°42\" (i.e., 8°42' in Aries) is in which Nakshatra and Charan?",
+      "options": [
+        "Ashwini, Charan I",
+        "Ashwini, Charan III",
+        "Bharni, Charan I",
+        "Kritika, Charan I"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4 example: 'Sun → 0 S 8 Degree 42 Seconds — Sign Aries — Ashwini III.' (Ashwini spans 0°–13°20'; charans of 3°20' each → 0–3°20' = I, 3°20'–6°40' = II, 6°40'–10° = III, 10°–13°20' = IV.)",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s4-q52",
+      "topic": "Worked Example",
+      "stem": "Per Session 4's worked example: Mercury at 11S 18°08' (Pisces 18°08') falls in which Nakshatra and Charan?",
+      "options": [
+        "Uttara Bhadrapada, Charan II",
+        "Revati, Charan IV",
+        "Pūrva Bhadrapada, Charan IV",
+        "Revati, Charan I"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 4: 'Me — 11 S 18 Degree 08 minute — Sign Pisces — Revati I.'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s4-q53",
+      "topic": "Mool Shanti Coverage",
+      "stem": "Mool Shanti is meant to protect / address which of the following per Session 4?",
+      "options": [
+        "Education and career only",
+        "Father, mother and self's health / comfort in life",
+        "Wealth and property only",
+        "Marriage and progeny only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 4: 'Mool Shanti — father, mother and self health / Health, comfort in life — issues in life.'",
+      "difficulty": "medium"
+    }
+  ]
+}

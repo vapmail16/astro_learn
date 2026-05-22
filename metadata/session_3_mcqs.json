@@ -1,0 +1,361 @@
+{
+  "session": 3,
+  "sessionTitle": "Nakshatra — Tri-pod of Astrology, Rahu/Ketu, Nakshatra distribution",
+  "noteTitle": "Session 3 - Nakshatra",
+  "version": "0.1.0-draft",
+  "sourceFiles": [
+    "session_3"
+  ],
+  "questions": [
+    {
+      "id": "s3-q01",
+      "topic": "Tri-pod of Astrology",
+      "stem": "Per Session 3, the 'tri-pod of astrology' consists of which three?",
+      "options": [
+        "Yog, Dasha, Transit",
+        "Planet, Aspect, House",
+        "Lagna, Moon, Sun",
+        "Nakshatra, Rashi, Planet"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 3: '3 Tri-pod of Astrology — Nakshatra, Rashi, Planet.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s3-q02",
+      "topic": "Earth as Reference",
+      "stem": "In Vedic astrology, what is treated as the fixed reference point around which everything revolves (including the Sun)?",
+      "options": [
+        "The Moon",
+        "The Earth",
+        "The Sun",
+        "The Lagna"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 3: 'In astrology Earth is fixed and everything around it revolves including sun.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s3-q03",
+      "topic": "Rahu / Ketu",
+      "stem": "When the Moon moves from the southern hemisphere to the northern hemisphere, this point is called:",
+      "options": [
+        "Madhya",
+        "Ketu (Dragon's tail)",
+        "Rahu (Dragon's head)",
+        "Lagna"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 3: 'When moon goes from south hemisphere to north hemisphere is called Rahu — Dragon's head.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s3-q04",
+      "topic": "Rahu / Ketu",
+      "stem": "When the Moon moves from the north hemisphere to the south hemisphere, the point is called:",
+      "options": [
+        "Anuradha",
+        "Ketu (Dragon's tail)",
+        "Mahapata",
+        "Rahu (Dragon's head)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 3: '… when it goes to north to south its called Ketu — dragon's tail.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s3-q05",
+      "topic": "Rahu / Ketu",
+      "stem": "Rahu is associated with which of the following in classical lore?",
+      "options": [
+        "Dragon's wing",
+        "Dragon's head",
+        "Dragon's eye",
+        "Dragon's tail"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 3 calls Rahu the 'Dragon's head'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s3-q06",
+      "topic": "Nakshatra Concept",
+      "stem": "What does the term Nakshatra refer to, per Session 3?",
+      "options": [
+        "A single bright star only",
+        "A planet's orbit",
+        "A house in the Kundali",
+        "A collection of stars forming a pattern"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 3: 'Collection of stars make pattern which are called nakshatra.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s3-q07",
+      "topic": "Nakshatra Distribution",
+      "stem": "How many Nakshatras occupy each Rashi (sign) on average, per the Session 3 framework?",
+      "options": [
+        "2.25",
+        "3",
+        "2",
+        "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 3: 'Every Rashi have 2.25 Nakshatra.' (27 Nakshatras / 12 Rashis = 2.25.)",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s3-q08",
+      "topic": "Charan Distribution Pattern",
+      "stem": "In the Charan distribution pattern across 12 Rashis used in Session 3, the FIRST Rashi takes which charan-pattern?",
+      "options": [
+        "1, 4, 4",
+        "2, 4, 3",
+        "4, 4, 1",
+        "3, 4, 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 3: 'Rashi 1 → 4 4 1.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s3-q09",
+      "topic": "Charan Distribution Pattern",
+      "stem": "Which Charan distribution pattern is used for the SECOND Rashi in the 4-row cycle taught in Session 3?",
+      "options": [
+        "4, 4, 1",
+        "3, 4, 2",
+        "1, 4, 4",
+        "2, 4, 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 3: 'Rashi 2 → 3 4 2.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s3-q10",
+      "topic": "Charan Distribution Pattern",
+      "stem": "Which pattern is used for the THIRD Rashi position?",
+      "options": [
+        "3, 4, 2",
+        "1, 4, 4",
+        "2, 4, 3",
+        "4, 4, 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 3: 'Rashi 3 → 2 4 3.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s3-q11",
+      "topic": "Charan Distribution Pattern",
+      "stem": "Which pattern is used for the FOURTH Rashi in the cycle?",
+      "options": [
+        "2, 4, 3",
+        "1, 4, 4",
+        "3, 4, 2",
+        "4, 4, 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 3: 'Rashi 4 → 1 4 4.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s3-q12",
+      "topic": "Charan Distribution Pattern",
+      "stem": "After completing the 4-Rashi cycle (4-4-1, 3-4-2, 2-4-3, 1-4-4), what does the pattern do to cover all 12 Rashis?",
+      "options": [
+        "Switches to a new Vimshottari pattern",
+        "Repeats twice more (3 cycles total of 4 Rashis each)",
+        "Doubles all numbers",
+        "Reverses backward"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 3: '… And then repeat twice to make 12 Rashi.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s3-q13",
+      "topic": "Mool Nakshatra",
+      "stem": "Per Session 3, what is the consequence noted for a child born in Mool Nakshatra if the puja is NOT performed within 27 days?",
+      "options": [
+        "Education will suffer",
+        "Marriage will be delayed",
+        "The child will have wealth problems",
+        "Father, self, or mother will have health issues"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 3: 'If a kid is born in mool nakshatra then within 27 days we should do puja else father, self, mother will have health issues.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s3-q14",
+      "topic": "Mool Nakshatra",
+      "stem": "Within how many days of birth should Mool Shanti puja be performed, per Session 3?",
+      "options": [
+        "27 days",
+        "11 days",
+        "21 days",
+        "7 days"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 3: 'within 27 days we should do puja …'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s3-q15",
+      "topic": "Vimshottari Dasha",
+      "stem": "Vimshottari Dasha is defined / starts from which planet's Nakshatra position?",
+      "options": [
+        "Moon's Nakshatra",
+        "Ascendant's Nakshatra",
+        "Sun's Nakshatra",
+        "Jupiter's Nakshatra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 3: 'Vishnotari dash are defined by nakshatra of moon.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s3-q16",
+      "topic": "Sign Personality Trait",
+      "stem": "Session 3 specifically notes that natives of which sign 'like movement all the time'?",
+      "options": [
+        "Sagittarius",
+        "Aries",
+        "Pisces",
+        "Cancer"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 3: 'Pisces — they like movement all the time.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s3-q17",
+      "topic": "Bhrigu Rishi Story",
+      "stem": "In the story of Bhrigu Rishi told in Session 3, who curses that astrologers will never be (financially) happy?",
+      "options": [
+        "Mata Lakshmi",
+        "Mata Parvati",
+        "Narada Muni",
+        "Lord Vishnu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 3: 'Mata Lakshmi got angry and she cussed him that all the astrologist will never be happy' — after Bhrigu placed his foot on Vishnu's chest.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s3-q18",
+      "topic": "Narada Story",
+      "stem": "Per Session 3, the curse from Mata Parvati on Narada Muni was that:",
+      "options": [
+        "Astrologers will lose their wealth",
+        "Astrologers must always speak the truth",
+        "Astrologers cannot marry",
+        "Astrologers' predictions will not be 100% accurate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 3: '… she also caused him that Astrologers predictions will not be 100% accurate.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s3-q19",
+      "topic": "Astrologer's Duty",
+      "stem": "Session 3 emphasizes which of the following as the responsibility / duty of an astrologer?",
+      "options": [
+        "Do not do unnecessary tuning in anyone's Prarabdh; don't do negative predictions",
+        "Predict every possible outcome with certainty",
+        "Do detailed negative predictions to alert clients",
+        "Always charge a fee for predictions"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 3: 'Responsibility of Astrology is not to do unnecessary tuning in anyone's prarabdh; Don't do negative predictions.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s3-q20",
+      "topic": "Maitri Rishi / Ved Vyas Story",
+      "stem": "In the Maitri Rishi / Ved Vyas story in Session 3, why is the agitated insect on the road afraid?",
+      "options": [
+        "It fears the falling Bhal card (a hot ember) from Ved Vyas's head will kill it",
+        "It fears predators in the forest",
+        "It fears the rains",
+        "It fears a passing chariot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 3: 'he said that the Bhal card which is coming from my head I am afraid that it might kill me …'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s3-q21",
+      "topic": "Maitri Rishi / Ved Vyas Story",
+      "stem": "In the same story, the insect's real fear is NOT about dying — what is it?",
+      "options": [
+        "Fear of being eaten by another animal",
+        "Fear of pain",
+        "Fear of dropping below insect form (further descent into lower yonis)",
+        "Fear of being forgotten"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 3: 'I am not worried about dying. I am worried that I am an insect now. What will I become if I go below this …'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s3-q22",
+      "topic": "Maitri Rishi / Ved Vyas Story",
+      "stem": "What boon / compassion does Ved Vyas grant to the insect in this story?",
+      "options": [
+        "Release from life-and-death cycles until it reaches Brahman yoni (human-Brahmin birth)",
+        "Wealth in the next life only",
+        "It becomes Ved Vyas's disciple instantly",
+        "Immediate Moksha"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 3: '… until you reach Brahman yoni I will release you from the life and death …'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s3-q23",
+      "topic": "Maitri Rishi / Ved Vyas Story",
+      "stem": "In the same story, how did the Brahmin boy receive knowledge of the Vedas and Upanishads at age 5?",
+      "options": [
+        "Through years of gurukul study",
+        "Through the Saraswat mantra (Ved Vyas downloaded knowledge to him)",
+        "By reading scriptures himself",
+        "Through dreams"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 3: 'Using saraswat mantra he gave all information and knowledge of Vedas upnishadads … Downloaded knowledge.'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s3-q24",
+      "topic": "Maitri Rishi / Ved Vyas Story",
+      "stem": "King Nandbhadra's first doubt that the Brahmin boy clears in the story was:",
+      "options": [
+        "Why are sinners happy in this world?",
+        "Why are the Vedas in Sanskrit?",
+        "Why do good people die young?",
+        "Why does the sun rise?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 3: 'his first doubt was why are sinners happy in this world?' The reply: good karma done with selfish (tamasic) intent gives benefits but keeps the soul bound to negative outcomes.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s3-q25",
+      "topic": "Total Nakshatras",
+      "stem": "How many Nakshatras are there in total in the system covered across Sessions 1–3?",
+      "options": [
+        "21",
+        "12",
+        "30",
+        "27"
+      ],
+      "correctIndex": 3,
+      "explanation": "12 Rashis × 2.25 Nakshatras = 27 Nakshatras total (also derivable from 360° ÷ 13°20').",
+      "difficulty": "easy"
+    }
+  ]
+}

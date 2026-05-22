@@ -1,0 +1,515 @@
+{
+  "session": 2,
+  "sessionTitle": "Karma Theory, Type of Kundali & Nakshatra Basics",
+  "noteTitle": "Session 2 - Karma Theory, Type of Kundali & Nakshatra Basics",
+  "version": "0.1.0-draft",
+  "sourceFiles": [
+    "session_2"
+  ],
+  "questions": [
+    {
+      "id": "s2-q01",
+      "topic": "Four Karmas",
+      "stem": "Which of the four karmas is described in Session 2 as 'karma brought from past lives — fixed things like family, parents, siblings, baseline health'?",
+      "options": [
+        "Sanchit Karma",
+        "Aagami Karma",
+        "Kriyaman Karma",
+        "Prarabdh Karma"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 2: 'Sanchit Karma — 5th house — Karma which will bring from past lives which you bring in this life; your prarabdh decides fixed things like family, parents, siblings, health …'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s2-q02",
+      "topic": "Four Karmas — Houses",
+      "stem": "Sanchit Karma is primarily read from which house, per Session 2?",
+      "options": [
+        "5th house",
+        "10th house",
+        "9th house",
+        "1st house"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 2: 'Sanchit Karma — 5th house.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s2-q03",
+      "topic": "Four Karmas — Houses",
+      "stem": "Prarabdh — what karma you have to do and face in this life — is read from which house?",
+      "options": [
+        "12th",
+        "9th",
+        "5th",
+        "7th"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 2: 'Prarabdh — 9th house — what Karma do you have to do in this life. What you have to face in this life.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s2-q04",
+      "topic": "Four Karmas — Houses",
+      "stem": "Kriyaman Karma — 'what you came to do' and a determinant of longevity — is associated with which house?",
+      "options": [
+        "5th house",
+        "10th house",
+        "9th house",
+        "7th house"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 2: 'Kriyaman Karma — 10th house — what you came to do. … Longevity is also considered using 10th house.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q05",
+      "topic": "Four Karmas — Aagami",
+      "stem": "Which divisional chart is highlighted in Session 2 for examining Aagami Karma (karma carried into next birth)?",
+      "options": [
+        "D9",
+        "D30",
+        "D10",
+        "D60"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 2: 'Aagami karma … Divisional charts — D60 (for D60 need birth time accurate).'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q06",
+      "topic": "Houses Symbolism",
+      "stem": "Which house is described in Session 2 as the 'exit gate' and indicator of how the next life will be?",
+      "options": [
+        "5th house (entry gate)",
+        "12th house",
+        "10th house",
+        "9th house (exit gate)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 2: '9th house is also called exit gate — how is our next life going to be.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q07",
+      "topic": "Karma Swaroop — Gita",
+      "stem": "Session 2 references which scripture and chapter for Karma Swaroop (shlokas 16, 17, 18)?",
+      "options": [
+        "Bhagavad Gita, Chapter 4",
+        "Bhagavad Gita, Chapter 2",
+        "Bhagavad Gita, Chapter 18",
+        "Bhagavad Gita, Chapter 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 2: 'Karma Swaroop — Bhagavant Gita — Adhya 4, 16, 17 and 18 shaloka.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q08",
+      "topic": "Karma Swaroop — Types",
+      "stem": "'Aakarma' as defined in Session 2 refers to:",
+      "options": [
+        "Karma that increases bondage",
+        "Karma without any expectation of outcome — takes us to Moksha",
+        "Karma we perform involuntarily",
+        "Karma done in dreams"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 2: 'Aakarma — those karma which takes us to moksha, without any expectation of outcome.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q09",
+      "topic": "Karma Swaroop — Types",
+      "stem": "Which of the following is listed in Session 2 as an example of 'Vikarma'?",
+      "options": [
+        "Charity and donation",
+        "Selfless service",
+        "Meditation and chanting",
+        "Sleep, laziness, bhog vilas, alcohol, non-veg, tamsic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 2: 'Vikarma — sleep, laziness, bhog vilas, alcohol, non veg, tamsic.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s2-q10",
+      "topic": "Karma Allocation",
+      "stem": "In the '100 karma units' model in Session 2, how many units are kept for the next life as Sanchit karma?",
+      "options": [
+        "20",
+        "80",
+        "60",
+        "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 2: 'You start with 100 Karma unit — 40 kept for next life — Sanchit karma; 60 given in this life (Prarabadh); 20 unit Kriyaman karma.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q11",
+      "topic": "Karma Allocation",
+      "stem": "How many of the 100 karma units are given in this life as Prarabdh, per Session 2?",
+      "options": [
+        "60",
+        "40",
+        "20",
+        "100"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 2: '60 given in this life (Prarabadh).'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q12",
+      "topic": "Karma Allocation",
+      "stem": "How many units of Kriyaman karma do we receive in the 100-unit framework taught in Session 2?",
+      "options": [
+        "40",
+        "20",
+        "10",
+        "33"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 2: '20 unit kıyaman karma — bhagvan will deduce out of 20 how much to give in this life or next life.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q13",
+      "topic": "Karma Allocation",
+      "stem": "Per Session 2, which house gives Sanchit karma, and how those karmas are utilized produces the karma seen in which other house?",
+      "options": [
+        "1st gives Sanchit; 7th shows utilization",
+        "5th gives Sanchit; 10th shows utilization (Prarabdh effect)",
+        "10th gives Sanchit; 5th shows utilization",
+        "9th gives Sanchit; 5th shows utilization"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 2: '5th house gives Sanchit karma and how you utilise these karma will give prarabh which is 10th house.'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s2-q14",
+      "topic": "Astrology & Scriptures",
+      "stem": "Which scripture does Session 2 explicitly say astrology students should read?",
+      "options": [
+        "Bhagavad Gita",
+        "Ramayana",
+        "Yoga Vasishta",
+        "Mahabharata"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 2: 'Those people who are studying astrology they should read Gita.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s2-q15",
+      "topic": "Last Life Detection",
+      "stem": "Per Session 2, which divisional charts are key when trying to determine if a person is in their last life?",
+      "options": [
+        "D45 and D60 (plus others)",
+        "D3 and D7",
+        "Only D60",
+        "D1 and D9 only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 2: 'Can we find out if this is last life of a person — Yes — D45, D60 — also other charts as well …'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s2-q16",
+      "topic": "Rebirth in Gita",
+      "stem": "Session 2 cites which reference in the Bhagavad Gita as confirming astrology's belief in rebirth?",
+      "options": [
+        "Chapter 18, Shloka 66",
+        "Chapter 2, Shloka 22",
+        "Chapter 4, Shloka 7",
+        "Chapter 2, Shloka 27"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 2: 'Rebirth — Chapter 2, Shaloka 27 — Astrology believes in rebirth.'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s2-q17",
+      "topic": "Karma Types — Fixed",
+      "stem": "Per Session 2, 'Fixed Karma' is best characterized by which of the following?",
+      "options": [
+        "No remedy, no daan, no jap will change it",
+        "Visible only in D9 chart",
+        "Reducible by daan and jap",
+        "Always changeable through Purushartha"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 2: 'Fixed Karma — no remedy, no daan, no jap.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q18",
+      "topic": "Karma Types — Flexible",
+      "stem": "Adradh / flexible karma can be changed, per Session 2, by which three things?",
+      "options": [
+        "Purushartha, Prarthana, Pashchatap",
+        "Daan, Yagya, Mantra",
+        "Pooja, Pind-daan, Tapasya",
+        "Sanchit, Prarabdh, Kriyaman"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 2: 'Adradh / flexible karma — you can change using Purushartha, Prarthana and pashyatap.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q19",
+      "topic": "Karma Types — Semi-flexible",
+      "stem": "Semi-flexible karma is described in Session 2 as:",
+      "options": [
+        "Guaranteed to complete",
+        "Possibility for the task to complete but no surety",
+        "Cannot be completed at all",
+        "Only relevant to past lives"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 2: 'Semi-Flexible — possibility for the task to complete but no surety.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s2-q20",
+      "topic": "Education Indicators",
+      "stem": "Per Session 2, the Saturn–Mars (Sa–Ma) combination in which house(s) indicates technical education?",
+      "options": [
+        "4th or 5th",
+        "11th or 12th",
+        "9th or 10th",
+        "1st or 2nd"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 2: 'Sa–Ma — 4th or 5th house — this shows technical education.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q21",
+      "topic": "Kundali Styles",
+      "stem": "In the North Indian Kundali style, which of the following is true?",
+      "options": [
+        "Both houses and rashis are fixed",
+        "Houses are fixed, zodiac signs are movable",
+        "Rashis are fixed, houses move clockwise",
+        "Houses are fixed, rashis move anti-clockwise"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 2: 'North Indian — Houses are fixed. Zodiac signs are movable.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s2-q22",
+      "topic": "Kundali Styles",
+      "stem": "In the South Indian Kundali style, what is fixed and what moves?",
+      "options": [
+        "Houses fixed; rashis move clockwise",
+        "Rashis fixed; houses move anti-clockwise",
+        "Rashis fixed; houses move clockwise",
+        "Both move based on Lagna"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 2: 'South Indian — Rashi's are fixed. Houses are movable, clockwise.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q23",
+      "topic": "Kundali Styles",
+      "stem": "In the East Indian Kundali style, houses move in which direction?",
+      "options": [
+        "Anti-clockwise",
+        "Diagonally",
+        "Clockwise",
+        "They are fixed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 2: 'East — Rashi are fixed. Houses are movable, Anti clockwise.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q24",
+      "topic": "Kundali Styles",
+      "stem": "In the Western Kundali style, per Session 2:",
+      "options": [
+        "Rashis are fixed and houses are fixed",
+        "Rashis move clockwise, houses fixed",
+        "Rashis are movable and houses are fixed (anti-clockwise)",
+        "Houses are movable clockwise"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 2: 'Western — Rashi are movable. Houses are fixed, Anti clockwise.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q25",
+      "topic": "Zodiac & Degrees",
+      "stem": "How many degrees does one Rashi (sign) span?",
+      "options": [
+        "60°",
+        "12°",
+        "30°",
+        "27°"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 2: '12 Rashi each Rashi is 30 degree which makes it complete 360 degree one full cycle.' Also: '1 S = 30 Degree.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s2-q26",
+      "topic": "Nakshatra Basics",
+      "stem": "Each Nakshatra is divided into how many pad / charan / steps?",
+      "options": [
+        "9",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 2: 'Each nakshatra have 4 pad/charan.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s2-q27",
+      "topic": "Angular Units",
+      "stem": "1 Degree equals how many minutes (geometric)?",
+      "options": [
+        "10'",
+        "60'",
+        "30'",
+        "100'"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 2: '1 D = 60' minutes.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s2-q28",
+      "topic": "Angular Units",
+      "stem": "1 Minute (of arc) equals how many seconds?",
+      "options": [
+        "60''",
+        "10''",
+        "100''",
+        "30''"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 2: '1 M = 60'' seconds.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s2-q29",
+      "topic": "Nakshatra Size",
+      "stem": "What is the angular span of one Nakshatra?",
+      "options": [
+        "10°",
+        "13°20'",
+        "30°",
+        "15°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 2: '1 N = 13 degree 20'.' (360° / 27 ≈ 13°20'.)",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q30",
+      "topic": "Nakshatra Span Derivation",
+      "stem": "How is 13°20' derived as the span of one Nakshatra in Session 2's working?",
+      "options": [
+        "360° ÷ 27 = 13° remainder 9°; 9° × 60 ÷ 27 = 20'",
+        "30° × 27 ÷ 12",
+        "360° ÷ 12 = 30° then halved",
+        "It is taken arbitrarily from tradition"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 2 walks through 360 ÷ 27 → 13 with 9° remainder; 9° × 60' ÷ 27 = 20', giving 13°20'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s2-q31",
+      "topic": "Charan Size",
+      "stem": "What is the angular span of one Charan (pad / step) of a Nakshatra?",
+      "options": [
+        "13°20'",
+        "1°40'",
+        "6°40'",
+        "3°20'"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 2: '1 Charan/pad/step = 3 degree 20 minute.' (13°20' ÷ 4 = 3°20'.)",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q32",
+      "topic": "Charan Impact",
+      "stem": "Per Session 2, which Charan of a Nakshatra is described as giving the BEST impact?",
+      "options": [
+        "Charan III",
+        "Charan IV",
+        "Charan II",
+        "Charan I"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 2: 'I — not much impact; II — best impact; III — less impact; IV — more impact from next Nakshatra.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q33",
+      "topic": "Charan Impact",
+      "stem": "Per Session 2, Charan IV of a Nakshatra is described as:",
+      "options": [
+        "No impact at all",
+        "Identical to Charan I",
+        "More impact from the NEXT Nakshatra",
+        "Best impact of all four"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 2: 'IV — more impact from next Nakshatra' — i.e. transitional.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s2-q34",
+      "topic": "Charan Impact",
+      "stem": "Charan I of a Nakshatra, per Session 2, is described as:",
+      "options": [
+        "Charan I only matters for moon",
+        "Total loss of significance",
+        "Strongest impact",
+        "Not much impact"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 2: 'I — not much impact.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s2-q35",
+      "topic": "Karmic Story",
+      "stem": "In the Bhishma Pitamah story cited in Session 2, the karmic balance he was suffering was traced to which past life?",
+      "options": [
+        "106th life ago",
+        "It could not be traced",
+        "Last life",
+        "7th life ago"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 2: 'Srikrishna said — you are right you didn't do in last 7 lives but in 106th life you were going in your rath; you put that snake on your arrow …'",
+      "difficulty": "hard"
+    },
+    {
+      "id": "s2-q36",
+      "topic": "Destiny vs Effort",
+      "stem": "Per Session 2, the relationship between destiny (bhagya) and Purushartha (hard work) in astrology is:",
+      "options": [
+        "Effort is irrelevant once destiny is set",
+        "Destiny is irrelevant once you put in effort",
+        "Mutually exclusive — only one operates",
+        "Interlinked — both work together"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 2: 'Destiny-bhagya vs purushartah-hard-work — In astrology they are interlinked.'",
+      "difficulty": "medium"
+    }
+  ]
+}

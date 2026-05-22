@@ -1,0 +1,83 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MCQ Import Schema v1 — Astro Learn",
+  "description": "One file per session. Importer maps `noteTitle` → existing StudyNote (or creates one) and inserts each question as an McqQuestion with status='draft' until human-published.",
+  "type": "object",
+  "required": ["session", "sessionTitle", "noteTitle", "questions"],
+  "properties": {
+    "session": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Session number (1, 2, 3, …)"
+    },
+    "sessionTitle": {
+      "type": "string",
+      "description": "Human-readable session title"
+    },
+    "noteTitle": {
+      "type": "string",
+      "description": "Title of the StudyNote these MCQs attach to (importer can match-or-create)"
+    },
+    "version": {
+      "type": "string",
+      "description": "Pack version, e.g. '0.1.0-draft'"
+    },
+    "sourceFiles": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Source note files this pack was authored from"
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "topic", "stem", "options", "correctIndex"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^s[0-9]+-q[0-9]+$",
+            "description": "Stable human-readable ID, e.g. 's1-q01'"
+          },
+          "topic": {
+            "type": "string",
+            "description": "Sub-topic tag within the session (e.g. 'Karma & Past Life')"
+          },
+          "stem": {
+            "type": "string",
+            "minLength": 5,
+            "description": "The question text"
+          },
+          "options": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": { "type": "string", "minLength": 1 },
+            "description": "Exactly 4 answer choices (per IMPLEMENTATION_PLAN §13 row B)"
+          },
+          "correctIndex": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3,
+            "description": "0-based index of the correct option"
+          },
+          "explanation": {
+            "type": "string",
+            "description": "Optional explanation shown after submit"
+          },
+          "difficulty": {
+            "type": "string",
+            "enum": ["easy", "medium", "hard"],
+            "description": "Optional difficulty hint for ordering / spaced revision"
+          },
+          "status": {
+            "type": "string",
+            "enum": ["draft", "published"],
+            "default": "draft",
+            "description": "Default 'draft' — human review gate before practice exposure (per IMPLEMENTATION_PLAN §12 risks)"
+          }
+        }
+      }
+    }
+  }
+}

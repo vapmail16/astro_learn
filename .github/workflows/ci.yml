@@ -1,0 +1,103 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: astro_learn_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint backend
+        working-directory: backend
+        run: npm run lint
+
+      - name: TypeScript check backend
+        working-directory: backend
+        run: npm run typecheck
+
+      - name: Setup test database
+        working-directory: backend
+        env:
+          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/astro_learn_test
+        run: npx prisma migrate deploy
+
+      - name: Run backend tests
+        working-directory: backend
+        env:
+          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/astro_learn_test
+          JWT_SECRET: test-secret
+          JWT_EXPIRES_IN: "604800"
+          ADMIN_BOOTSTRAP_ENABLED: "false"
+          ADMIN_BOOTSTRAP_SECRET: test-bootstrap-secret
+          UPLOAD_DIR: ./test-uploads
+          BCRYPT_ROUNDS: "10"
+        run: npm run test:coverage
+
+      - name: Upload backend coverage
+        uses: codecov/codecov-action@v4
+        with:
+          files: ./backend/coverage/lcov.info
+          flags: backend
+
+  mobile:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint mobile
+        working-directory: mobile
+        run: npm run lint
+
+      - name: TypeScript check mobile
+        working-directory: mobile
+        run: npm run typecheck
+
+      - name: Run mobile tests
+        working-directory: mobile
+        run: npm run test:coverage
+
+      - name: Upload mobile coverage
+        uses: codecov/codecov-action@v4
+        with:
+          files: ./mobile/coverage/lcov.info
+          flags: mobile

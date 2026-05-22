@@ -1,0 +1,1357 @@
+openapi: 3.1.0
+info:
+  title: Astro Learn API
+  version: 1.0.0
+  description: Mobile app to learn astrology through multiple-choice drills
+
+servers:
+  - url: http://localhost:3000
+    description: Development server
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+  schemas:
+    Error:
+      type: object
+      required:
+        - error
+      properties:
+        error:
+          type: object
+          required:
+            - code
+            - message
+          properties:
+            code:
+              type: string
+            message:
+              type: string
+            details:
+              type: object
+
+    User:
+      type: object
+      required:
+        - id
+        - email
+        - role
+      properties:
+        id:
+          type: string
+          format: uuid
+        email:
+          type: string
+          format: email
+        role:
+          type: string
+          enum: [admin, learner]
+
+    Topic:
+      type: object
+      required:
+        - id
+        - name
+      properties:
+        id:
+          type: string
+          format: uuid
+        name:
+          type: string
+
+    Block:
+      oneOf:
+        - type: object
+          required:
+            - id
+            - type
+            - text
+          properties:
+            id:
+              type: string
+              format: uuid
+            type:
+              type: string
+              enum: [paragraph]
+            text:
+              type: string
+        - type: object
+          required:
+            - id
+            - type
+            - uploadId
+          properties:
+            id:
+              type: string
+              format: uuid
+            type:
+              type: string
+              enum: [image]
+            uploadId:
+              type: string
+              format: uuid
+            caption:
+              type: string
+
+    NoteSummary:
+      type: object
+      required:
+        - id
+        - title
+        - sortOrder
+      properties:
+        id:
+          type: string
+          format: uuid
+        title:
+          type: string
+        sortOrder:
+          type: integer
+
+    Note:
+      type: object
+      required:
+        - id
+        - title
+        - blocks
+        - sortOrder
+        - topicId
+      properties:
+        id:
+          type: string
+          format: uuid
+        title:
+          type: string
+        blocks:
+          type: array
+          items:
+            $ref: '#/components/schemas/Block'
+        sortOrder:
+          type: integer
+        topicId:
+          type: string
+          format: uuid
+
+    Upload:
+      type: object
+      required:
+        - id
+        - mimeType
+        - byteSize
+        - createdAt
+      properties:
+        id:
+          type: string
+          format: uuid
+        mimeType:
+          type: string
+        byteSize:
+          type: integer
+        createdAt:
+          type: string
+          format: date-time
+
+    McqQuestion:
+      type: object
+      required:
+        - id
+        - noteId
+        - stem
+        - options
+        - correctIndex
+        - status
+      properties:
+        id:
+          type: string
+          format: uuid
+        noteId:
+          type: string
+          format: uuid
+        stem:
+          type: string
+        options:
+          type: array
+          items:
+            type: string
+          minItems: 4
+          maxItems: 4
+        correctIndex:
+          type: integer
+          minimum: 0
+          maximum: 3
+        explanation:
+          type: string
+        status:
+          type: string
+          enum: [draft, published]
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+
+    McqPayload:
+      type: object
+      required:
+        - id
+        - noteId
+        - stem
+        - options
+        - noteTitle
+        - topicName
+        - notePreview
+      properties:
+        id:
+          type: string
+          format: uuid
+        noteId:
+          type: string
+          format: uuid
+        stem:
+          type: string
+        options:
+          type: array
+          items:
+            type: string
+          minItems: 4
+          maxItems: 4
+        shuffleSeed:
+          type: string
+          nullable: true
+        noteTitle:
+          type: string
+          description: Title of the study note this MCQ belongs to
+        topicName:
+          type: string
+          nullable: true
+          description: Topic name for the note (null if unavailable)
+        notePreview:
+          type: string
+          nullable: true
+          description: Learner-safe excerpt from paragraph blocks only
+
+paths:
+  /health:
+    get:
+      summary: Health check
+      tags: [Health]
+      responses:
+        '200':
+          description: Service is healthy
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: ok
+
+  /api/auth/register:
+    post:
+      summary: Register new learner
+      tags: [Auth]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - email
+                - password
+              properties:
+                email:
+                  type: string
+                  format: email
+                password:
+                  type: string
+                  minLength: 8
+      responses:
+        '201':
+          description: User created
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  user:
+                    $ref: '#/components/schemas/User'
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '409':
+          description: Email already exists
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/auth/register-admin:
+    post:
+      summary: Register admin (bootstrap; §4.2.1)
+      tags: [Auth]
+      description: >
+        Requires ADMIN_BOOTSTRAP_ENABLED=true and matching ADMIN_BOOTSTRAP_SECRET
+        vs body bootstrapSecret. No Bearer token.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - email
+                - password
+                - bootstrapSecret
+              properties:
+                email:
+                  type: string
+                  format: email
+                password:
+                  type: string
+                  minLength: 8
+                bootstrapSecret:
+                  type: string
+      responses:
+        '201':
+          description: Admin created
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  user:
+                    $ref: '#/components/schemas/User'
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '403':
+          description: Bootstrap disabled or invalid secret
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '409':
+          description: Email already exists
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/auth/login:
+    post:
+      summary: Login
+      tags: [Auth]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - email
+                - password
+              properties:
+                email:
+                  type: string
+                  format: email
+                password:
+                  type: string
+      responses:
+        '200':
+          description: Login successful
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  accessToken:
+                    type: string
+                  expiresIn:
+                    type: number
+                  user:
+                    $ref: '#/components/schemas/User'
+        '401':
+          description: Invalid credentials
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/auth/logout:
+    post:
+      summary: Logout (client discards JWT)
+      tags: [Auth]
+      security:
+        - bearerAuth: []
+      responses:
+        '204':
+          description: No content; client clears stored token
+        '401':
+          description: Missing or invalid Bearer token
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/auth/me:
+    get:
+      summary: Get current user
+      tags: [Auth]
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: User info
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  user:
+                    $ref: '#/components/schemas/User'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/topics:
+    get:
+      summary: List all topics
+      tags: [Topics]
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Topics list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  topics:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Topic'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    post:
+      summary: Create topic (admin only)
+      tags: [Topics]
+      security:
+        - bearerAuth: []
+      description: Phase 2 fully implemented; learners receive 403 FORBIDDEN_ROLE.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - name
+              properties:
+                name:
+                  type: string
+      responses:
+        '201':
+          description: Topic created successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  topic:
+                    $ref: '#/components/schemas/Topic'
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '403':
+          description: Caller is not admin (FORBIDDEN_ROLE)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/topics/{topicId}/notes:
+    get:
+      summary: List notes for a topic (admin only)
+      tags: [Notes]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: topicId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Note summaries list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  notes:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/NoteSummary'
+        '403':
+          description: Learner role forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: Topic not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    post:
+      summary: Create note with blocks (admin only)
+      tags: [Notes]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: topicId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - title
+                - blocks
+              properties:
+                title:
+                  type: string
+                blocks:
+                  type: array
+                  items:
+                    $ref: '#/components/schemas/Block'
+                sortOrder:
+                  type: integer
+      responses:
+        '201':
+          description: Note created
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  note:
+                    $ref: '#/components/schemas/Note'
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '403':
+          description: Learner role forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: Topic not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/notes/{noteId}:
+    get:
+      summary: Get full note with blocks (admin only)
+      tags: [Notes]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: noteId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Full note with blocks
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  note:
+                    $ref: '#/components/schemas/Note'
+        '403':
+          description: Learner role forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: Note not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    patch:
+      summary: Update note (admin only)
+      tags: [Notes]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: noteId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                title:
+                  type: string
+                blocks:
+                  type: array
+                  items:
+                    $ref: '#/components/schemas/Block'
+                sortOrder:
+                  type: integer
+      responses:
+        '200':
+          description: Note updated
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  note:
+                    $ref: '#/components/schemas/Note'
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '403':
+          description: Learner role forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: Note not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    delete:
+      summary: Soft-delete note (admin only)
+      tags: [Notes]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: noteId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '204':
+          description: Note soft-deleted
+        '403':
+          description: Learner role forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: Note not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/uploads:
+    post:
+      summary: Upload file (admin only)
+      tags: [Uploads]
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required:
+                - file
+              properties:
+                file:
+                  type: string
+                  format: binary
+      responses:
+        '201':
+          description: File uploaded
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  upload:
+                    $ref: '#/components/schemas/Upload'
+        '400':
+          description: No file provided
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '403':
+          description: Learner role forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/uploads/{uploadId}/file:
+    get:
+      summary: Download file (Option A corpus-linked admin access)
+      tags: [Uploads]
+      security:
+        - bearerAuth: []
+      description: |
+        Admin can access if: (1) upload.ownerUserId === auth.userId OR (2) uploadId referenced in non-deleted StudyNote blocks.
+        Learners always receive 403 FORBIDDEN_ROLE.
+      parameters:
+        - name: uploadId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: File binary
+          content:
+            image/*:
+              schema:
+                type: string
+                format: binary
+            application/pdf:
+              schema:
+                type: string
+                format: binary
+        '403':
+          description: Access denied (orphan upload for non-owner admin or learner)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: Upload not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/notes/{noteId}/mcqs:
+    get:
+      summary: List all MCQs for a note (admin only)
+      tags: [MCQs]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: noteId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: MCQs list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  mcqs:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/McqQuestion'
+        '403':
+          description: Learner role forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: Note not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    post:
+      summary: Create MCQ (admin only)
+      tags: [MCQs]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: noteId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - stem
+                - options
+                - correctIndex
+              properties:
+                stem:
+                  type: string
+                options:
+                  type: array
+                  items:
+                    type: string
+                  minItems: 4
+                  maxItems: 4
+                correctIndex:
+                  type: integer
+                  minimum: 0
+                  maximum: 3
+                explanation:
+                  type: string
+                status:
+                  type: string
+                  enum: [draft, published]
+                  default: draft
+      responses:
+        '201':
+          description: MCQ created
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  mcq:
+                    $ref: '#/components/schemas/McqQuestion'
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '403':
+          description: Learner role forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: Note not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/mcqs/{mcqId}:
+    patch:
+      summary: Update MCQ (admin only)
+      tags: [MCQs]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: mcqId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                stem:
+                  type: string
+                options:
+                  type: array
+                  items:
+                    type: string
+                  minItems: 4
+                  maxItems: 4
+                correctIndex:
+                  type: integer
+                  minimum: 0
+                  maximum: 3
+                explanation:
+                  type: string
+                status:
+                  type: string
+                  enum: [draft, published]
+      responses:
+        '200':
+          description: MCQ updated
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  mcq:
+                    $ref: '#/components/schemas/McqQuestion'
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '403':
+          description: Learner role forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: MCQ not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    delete:
+      summary: Soft-delete MCQ (admin only)
+      tags: [MCQs]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: mcqId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '204':
+          description: MCQ soft-deleted
+        '403':
+          description: Learner role forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: MCQ not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/practice/test-published-only:
+    get:
+      summary: Phase 3 probe — published MCQs (McqPayload only)
+      tags: [Practice]
+      description: |
+        Temporary until Phase 4 `POST /practice/main/start-or-resume`.
+        Returns only published MCQs on non-deleted notes; optional `topicId` query scopes by topic.
+        Items match §4.6 McqPayload (no correctIndex or explanation).
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: topicId
+          in: query
+          required: false
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Published MCQs only
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  mcqs:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/McqPayload'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '500':
+          description: Unexpected failure
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/practice/main/start-or-resume:
+    post:
+      summary: Start or resume Main practice cycle (§4.6)
+      tags: [Practice]
+      description: |
+        Creates new cycle if none exists or previous cycle is complete.
+        Returns current cycle state with next question (McqPayload).
+        Supports scoping by topicId or all topics (omit topicId).
+        Set `forceNewCycle` to true to discard the saved cycle for this scope and reshuffle from the current published pool (e.g. after importing new MCQs).
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - scope
+              properties:
+                scope:
+                  type: object
+                  properties:
+                    topicId:
+                      type: string
+                      format: uuid
+                      description: Optional topic filter; omit for all topics
+                forceNewCycle:
+                  type: boolean
+                  description: Drop the existing cycle for this scope and start a new shuffle
+      responses:
+        '200':
+          description: Cycle state with next question
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - scopeKey
+                  - cycle
+                  - state
+                properties:
+                  scopeKey:
+                    type: string
+                    example: "topic:uuid|publishedOnly:true|catalog:global|learner:uuid"
+                  cycle:
+                    type: object
+                    required:
+                      - id
+                      - eligibleCount
+                      - nextIndex
+                      - cycleOrdinal
+                      - createdAt
+                    properties:
+                      id:
+                        type: string
+                        format: uuid
+                      eligibleCount:
+                        type: integer
+                        description: Total questions in this cycle
+                      nextIndex:
+                        type: integer
+                        description: Current cursor position
+                      cycleOrdinal:
+                        type: integer
+                        description: Cycle number for this scope
+                      createdAt:
+                        type: string
+                        format: date-time
+                  nextQuestion:
+                    allOf:
+                      - $ref: '#/components/schemas/McqPayload'
+                      - nullable: true
+                  state:
+                    type: string
+                    enum: [IN_PROGRESS, CYCLE_COMPLETE]
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '409':
+          description: EMPTY_POOL - no published questions in scope
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/practice/main/submit:
+    post:
+      summary: Submit answer for Main practice (§4.6)
+      tags: [Practice]
+      description: |
+        Records attempt, advances cursor, returns correctness and next question.
+        Idempotent: replaying same (cycleId, questionId, clientAttemptId) returns same response.
+        Uses transaction with row-level lock for concurrency safety.
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - cycleId
+                - questionId
+                - chosenIndex
+                - clientAttemptId
+              properties:
+                cycleId:
+                  type: string
+                  format: uuid
+                questionId:
+                  type: string
+                  format: uuid
+                chosenIndex:
+                  type: integer
+                  minimum: 0
+                  maximum: 3
+                clientAttemptId:
+                  type: string
+                  format: uuid
+                  description: Client-generated UUID for idempotency
+                startedAtMs:
+                  type: integer
+                  description: Optional timestamp (milliseconds since epoch)
+      responses:
+        '200':
+          description: Attempt recorded, next question provided
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - correct
+                  - correctIndex
+                  - cycle
+                  - state
+                properties:
+                  correct:
+                    type: boolean
+                  correctIndex:
+                    type: integer
+                    minimum: 0
+                    maximum: 3
+                  explanation:
+                    type: string
+                    nullable: true
+                  cycle:
+                    type: object
+                    required:
+                      - nextIndex
+                      - remaining
+                    properties:
+                      nextIndex:
+                        type: integer
+                      remaining:
+                        type: integer
+                  nextQuestion:
+                    allOf:
+                      - $ref: '#/components/schemas/McqPayload'
+                      - nullable: true
+                  state:
+                    type: string
+                    enum: [IN_PROGRESS, CYCLE_COMPLETE]
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: CYCLE_NOT_FOUND or QUESTION_NOT_FOUND
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '409':
+          description: SCOPE_MISMATCH - questionId does not match cursor position
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/practice/revision/next:
+    post:
+      summary: Get next revision question
+      tags:
+        - practice
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                topicId:
+                  type: string
+                  format: uuid
+                  description: Optional topic filter. Omit for all topics.
+      responses:
+        '200':
+          description: Revision question or empty pool
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - question
+                  - poolStats
+                properties:
+                  question:
+                    allOf:
+                      - $ref: '#/components/schemas/McqPayload'
+                      - nullable: true
+                    description: Random question from revision pool, or null if pool is empty
+                  poolStats:
+                    type: object
+                    required:
+                      - eligible
+                    properties:
+                      eligible:
+                        type: integer
+                        description: Number of questions in the revision pool
+        '400':
+          description: Validation error (invalid topicId format)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'

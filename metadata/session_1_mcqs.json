@@ -1,0 +1,473 @@
+{
+  "session": 1,
+  "sessionTitle": "Introduction to Astrology",
+  "noteTitle": "Session 1 - Introduction",
+  "version": "0.1.0-draft",
+  "sourceFiles": [
+    "session_1_"
+  ],
+  "questions": [
+    {
+      "id": "s1-q01",
+      "topic": "Kundali Basics",
+      "stem": "When the Lagna Kundali is fixed at the moment of birth, what term is used for the planets that are moving at that time?",
+      "options": [
+        "Bhav",
+        "Dasha",
+        "Transit (Gochara)",
+        "Lagna"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per Session 1 notes: 'Planets are moving all the time. At the time you were born, some planets were moving — that is called transit.' The Lagna Kundali is then fixed based on the birth moment.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q02",
+      "topic": "Karma & Past Life",
+      "stem": "In Vedic astrology, the kind of life one gets — decided by past-life karma — is called what?",
+      "options": [
+        "Kriyaman",
+        "Aagami",
+        "Prarabdha",
+        "Sanchit"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 1: 'Your past life karma decides what kind of life you will get — this is called Prarabdha.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q03",
+      "topic": "Kids & Karma stages",
+      "stem": "According to the Kids & Karma framework taught in Session 1, the period from 0–4 years of a child is influenced by whose past karma?",
+      "options": [
+        "Mother's past karma",
+        "Grandparents' karma",
+        "Child's own past karma",
+        "Father's past karma"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 1: 0–4 years → Mother's past karma; 4–8 years → Father's past karma; 8–12 years → Self; after 12 → child's new Prarabdha.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q04",
+      "topic": "Kids & Karma stages",
+      "stem": "From 4–8 years, a child's life is shaped primarily by:",
+      "options": [
+        "Father's past karma",
+        "Mother's past karma",
+        "Sibling karma",
+        "The child's own Prarabdha"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 1: 4–8 years → Father's past karma.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q05",
+      "topic": "Kids & Karma stages",
+      "stem": "At what age does a child's own new Prarabdha begin to take effect per Session 1?",
+      "options": [
+        "After 16",
+        "After 8",
+        "After 12",
+        "From birth"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 1: 'After 12 → Kid's new Prarabdha.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q06",
+      "topic": "Karma & Houses",
+      "stem": "Which house is described in Session 1 as the 'entry gate' for past-life karma?",
+      "options": [
+        "5th house",
+        "9th house",
+        "12th house",
+        "1st house"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 1: 'Karma & Siddhanta → Past life. House 5 is the entry gate.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q07",
+      "topic": "Anand Gautham Siddhanta",
+      "stem": "Per the Anand Gautham Siddhanta taught in Session 1, what happens when your net karma impact becomes zero?",
+      "options": [
+        "You attain Moksha and do not take birth again",
+        "You take a much better next birth",
+        "Your Prarabdha resets",
+        "You start a fresh Sanchit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 1: 'If your net karma impact is zero, you will get Moksha and you will not take birth again.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s1-q08",
+      "topic": "Reducing Karmic Debt",
+      "stem": "Session 1 says the best way to reduce karmic debt is to:",
+      "options": [
+        "Ignore karma altogether",
+        "React strongly so karma is balanced fast",
+        "Perform only worldly duties",
+        "Leave the response to God and not react too much"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 1: 'Best way to reduce karmic debt → Leave the response to God → Don't react too much.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s1-q09",
+      "topic": "3P Concept",
+      "stem": "The 3P concept in astrology is composed of which three components, each contributing 33⅓%?",
+      "options": [
+        "Prarabdha, Purushartha, Prarthana",
+        "Prarabdha, Punya, Paap",
+        "Purushartha, Pooja, Pashchatap",
+        "Prarthana, Pooja, Pind-daan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 1: '3P Concept (this is fixed) — P (33⅓%) Prarabdha, P (33⅓%) Purushartha, P (33⅓%) Prarthana.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s1-q10",
+      "topic": "3P Concept",
+      "stem": "What share of the 3P concept does Purushartha (effort) hold?",
+      "options": [
+        "50%",
+        "33⅓%",
+        "66⅔%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each of Prarabdha, Purushartha, and Prarthana contributes 33⅓% per Session 1.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q11",
+      "topic": "Remedies",
+      "stem": "Session 1 highlights which path as a life-changing remedy for all problems?",
+      "options": [
+        "Gayatri Mantra Path",
+        "Mahamrityunjaya Path",
+        "Vishnu Sahasranama Path",
+        "Hanuman Chalisa Path"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 1: 'Application → Vishnu Sahasranama Path → Life-changing remedy for all problems.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q12",
+      "topic": "Origin of Jyotish",
+      "stem": "Where did Jyotish (Vedic astrology) originate from, per Session 1?",
+      "options": [
+        "It comes from the Puranas only",
+        "It is independent of the Vedas",
+        "It originated outside India and was later adopted",
+        "It is part of the Vedanga (after the Vedas) — eyes & ears of the Vedas"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 1: 'After Vedas came Vedanga; Jyotish is part of Vedanga — Eyes & ears of Vedas.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s1-q13",
+      "topic": "Traditional vs Modern Reading",
+      "stem": "In traditional astrology, Rahu in the 5th house indicates someone who will not study much. What does Session 1 say about the modern interpretation?",
+      "options": [
+        "It only applies to artists today",
+        "It is still purely negative in the modern era",
+        "Today it can be good in AI/ML, bringing innovative ideas (Rahu in 5th or 10th)",
+        "Modern astrology completely rejects this reading"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 1: 'Rahu should be in 5th or 10th house → Today it will bring innovative ideas which were not there before' — esp. AI/ML.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s1-q14",
+      "topic": "Houses & Significations",
+      "stem": "Mars in which house is flagged in Session 1 as a classical indicator of marriage issues (subject to checking other factors)?",
+      "options": [
+        "7th house",
+        "12th house",
+        "10th house",
+        "4th house"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 1: 'Mars in 7th house → Married issues → Need to check all other scenarios.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q15",
+      "topic": "Astrologer Ethics",
+      "stem": "Which is NOT advice given to astrologers in Session 1?",
+      "options": [
+        "Keep your aura high and positive",
+        "Volunteer detailed negative predictions to warn clients",
+        "Recite Vishnu Sahasranama",
+        "Don't go unnecessarily into someone's Prarabdha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 1 warns against unnecessary intrusion into Prarabdha. The other three points are explicitly recommended.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s1-q16",
+      "topic": "Houses (Bhav)",
+      "stem": "The 1–12 houses of a Kundali are collectively called:",
+      "options": [
+        "Yog",
+        "Pad",
+        "Bhav",
+        "Charan"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 1: '1–12 houses are called Bhav.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q17",
+      "topic": "Houses (Bhav)",
+      "stem": "Which of the following is NOT a name used for the lord of a house?",
+      "options": [
+        "Bhavesh",
+        "Charan Pati",
+        "House Lord",
+        "Bhav Pati"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 1: 'Lord is called: House Lord, Bhavesh, Bhav Pati.' Charan Pati is not given.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q18",
+      "topic": "Mathematical Basis",
+      "stem": "Why are there exactly 12 houses in a Kundali (mathematical reason)?",
+      "options": [
+        "Because there are 12 months",
+        "Because there are 12 Nakshatras",
+        "Because 30° × 12 = 360° (full zodiac circle)",
+        "Because there are 12 planets"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 1 — mathematical reason: 30° × 12 = 360°.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q19",
+      "topic": "Four Purusharthas",
+      "stem": "Which option lists the four Purusharthas in the order given in Session 1?",
+      "options": [
+        "Dharma, Kama, Artha, Moksha",
+        "Dharma, Artha, Kama, Moksha",
+        "Artha, Dharma, Kama, Moksha",
+        "Kama, Artha, Dharma, Moksha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 1 lists the 4 Purusharthas as 1. Dharma 2. Artha 3. Kama 4. Moksha.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q20",
+      "topic": "House Trines",
+      "stem": "Houses 1, 5, and 9 together form which Trine, per Session 1?",
+      "options": [
+        "Artha Trine",
+        "Dharma Trine",
+        "Moksha Trine",
+        "Kama Trine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 1: '1, 5, 9 → Dharma Trine → Strong life blessings.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q21",
+      "topic": "House Trines",
+      "stem": "The Artha Trine consists of which houses?",
+      "options": [
+        "4, 8, 12",
+        "3, 7, 11",
+        "1, 5, 9",
+        "2, 6, 10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 1: '2, 6, 10 → Artha Trine → Struggle / Work / Effort.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q22",
+      "topic": "House Trines",
+      "stem": "Which Trine is associated with desire, ambition, and fulfilment?",
+      "options": [
+        "Dharma Trine (1, 5, 9)",
+        "Kama Trine (3, 7, 11)",
+        "Moksha Trine (4, 8, 12)",
+        "Artha Trine (2, 6, 10)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 1: '3, 7, 11 → Kama Trine → Desire, ambition, fulfilment.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q23",
+      "topic": "House Trines",
+      "stem": "Houses 4, 8, and 12 form the Moksha Trine. What is its core significance per Session 1?",
+      "options": [
+        "Detachment, inner journey, liberation",
+        "Struggle, work, effort",
+        "Desire and ambition",
+        "Strong life blessings"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 1: '4, 8, 12 → Moksha Trine → Detachment, inner journey, liberation.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q24",
+      "topic": "Four Pillars",
+      "stem": "Session 1 says astrology works around four pillars. Which set is correct?",
+      "options": [
+        "Vedas, Vedangas, Puranas, Upanishads",
+        "Rashi, Nakshatra, House, Planet",
+        "Lagna, Dasha, Transit, Yog",
+        "Sun, Moon, Mars, Jupiter"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 1: 'Astrology works around these 4 pillars — Rashi – Nakshatra – House – Planet.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q25",
+      "topic": "Ashtakavarga",
+      "stem": "Per Session 1, Ashtakavarga is used to predict which of the following areas?",
+      "options": [
+        "Marriage, Children, Relationships",
+        "Career only",
+        "Foreign travel and overseas business only",
+        "Politics and elections only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Session 1 lists Ashtakavarga predictions for Marriage, Children, and Relationships.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s1-q26",
+      "topic": "Ashtakavarga Scoring",
+      "stem": "In the Ashtakavarga scoring noted in Session 1, a score of 28 and above is considered:",
+      "options": [
+        "Inconclusive",
+        "Average",
+        "Weak",
+        "Good"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 1: '28 & above → Good; 19 & below → Weak.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q27",
+      "topic": "Ashtakavarga Scoring",
+      "stem": "An Ashtakavarga score of 19 and below is considered:",
+      "options": [
+        "Average",
+        "Excellent",
+        "Weak",
+        "Good"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 1: '19 & below → Weak.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q28",
+      "topic": "Event Prediction",
+      "stem": "Per Session 1, an event will happen only when all three of these align. Which three?",
+      "options": [
+        "Rashi, Nakshatra, Charan",
+        "Lagna, Moon, Sun",
+        "Yoga, Dosha, Remedy",
+        "Promise, Dasha, Transit (Gochara)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 1: 'For an event to happen, we need three things — Promise, Dasha, Transit (Gochara).'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s1-q29",
+      "topic": "Karma Types",
+      "stem": "Session 1 classifies karma into three flexibility types. Which set is correct?",
+      "options": [
+        "Dharma, Artha, Kama",
+        "Sanchit, Prarabdh, Kriyaman",
+        "Fixed, Flexible, Semi-flexible",
+        "Punya, Paap, Mishra"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 1: 'Karma Types — Fixed, Flexible, Semi-flexible.'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "s1-q30",
+      "topic": "Karma Flexibility Rule",
+      "stem": "Karma is considered FLEXIBLE in Session 1's framework when which divisional charts show the same indication?",
+      "options": [
+        "D1, D9, D30 same",
+        "Only D1 and D60",
+        "D1, D9, D7 same",
+        "D1, D9, D7, D30 same"
+      ],
+      "correctIndex": 2,
+      "explanation": "Session 1: 'Flexible — D1, D9, D7 same here → Flexible.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s1-q31",
+      "topic": "Karma Flexibility Rule",
+      "stem": "When D1, D9, D7, and D30 all indicate the same thing, Session 1 calls that karma:",
+      "options": [
+        "Semi-flexible",
+        "Unmeasurable",
+        "Fully flexible — easy to change",
+        "Fixed — no hope"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 1: 'Fixed — D1, D9, D7, D30 → No hope (very fixed).'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s1-q32",
+      "topic": "Karma Relief Exception",
+      "stem": "Per Session 1, what offers relief even in a 'fixed' karmic scenario, so that prayers/remedies become worthwhile?",
+      "options": [
+        "Saturn aspect on 1st house",
+        "Jupiter (or any other good planet) aspecting the 5th house",
+        "Rahu aspect on 9th house",
+        "Mars aspecting the 7th house"
+      ],
+      "correctIndex": 1,
+      "explanation": "Session 1: 'If Jupiter aspects or any other good planet aspects the 5th house, then you do prayers/remedies.'",
+      "difficulty": "medium"
+    },
+    {
+      "id": "s1-q33",
+      "topic": "Study Order",
+      "stem": "Session 1 recommends the following order to study Jyotish:",
+      "options": [
+        "Yogas → Aspects → Houses",
+        "Rashi → Planets → Nakshatras",
+        "Dasha → Transit → Yog",
+        "Planets and planet lords → Nakshatras → Rashi"
+      ],
+      "correctIndex": 3,
+      "explanation": "Session 1 'Learning / How to Study Jyotish' — Planets → Planet lords → Nakshatras → Rashi.",
+      "difficulty": "easy"
+    }
+  ]
+}
